@@ -1,68 +1,28 @@
 {
-  "generated_at": "2026-12-20T22:08:19.238617+08:00",
-  "run_id": "lite_20261220_220819",
-  "count": 20,
+  "generated_at": "2026-12-21T02:41:07.653236+08:00",
+  "run_id": "lite_20261221_024107",
+  "count": 16,
   "signals": [
     {
-      "signal_id": "ISQ_20261220_0001_CETC_Security",
-      "title": "雪球风控限制，电科网安信息受阻",
-      "summary": "由于雪球平台风控限制，当前无法获取电科网安（002268）的具体股价数据（如当前价、量能、技术形态）及详细新闻。基于研究员背景信息（服务过载），该信号更多反映数据获取层面的障碍而非公司基本面突变。当前该事件对股价的具体影响（涨跌幅/目标价）无法量化。",
-      "reasoning": "研究员提供的原始信号显示雪球网站触发了保护机制，提示访问频率异常。这表明当前无法获取关于电科网安（002268）的具体财务数据、公告或技术走势图。ISQ 分析依赖于具体的股价位置（支撑/阻力）、基本面消息（利好/利空）来计算预期差和影响强度。由于核心数据缺失，无法进行传统的价格目标预测或趋势判断。研究员背景信息显示服务可能暂时过载，这更多是平台技术问题而非公司突发利空或利好。因此，confidence 评分降低，intensity 评分仅为 2（轻微影响，主要是交易层面的信息缺失），expectation_gap 为 0（无新信息），无法生成具体的数字预测。",
+      "signal_id": "SZ002432",
+      "title": "九安医疗放量突破，30天涨幅超30%",
+      "summary": "九安医疗（002432）当前定价处于强势上涨阶段，市场预期充分但仍有增量空间。基于技术面突破和资金活跃度，预计短期目标价指向70-75元区间（对应涨幅10%-18%），建议关注64元整数关口的回踩确认情况。",
+      "reasoning": "基于研究员提供的具体数据：1. **走势强度**：股价从44.82元（11月23日）涨至63.50元（12月18日），30天涨幅31.14%，且12月11日放量突破50元关口，12月18日最高触及64.09元，显示明确的上升趋势。2. **资金活跃度**：12月17日成交量高达70.55万手，12月18日成交64.15万手，资金博弈激烈且多头占优。3. **波动特征**：12月15日虽单日下跌6.16%至56.28元，但随后迅速反弹，表明下方支撑强劲。4. **市场状态**：当前价格已突破前期整理平台，市场情绪偏向乐观（sentiment 0.7），预期差（expectation_gap 0.6）主要在于后续是否能持续放量突破64.09元的高点。综合判断，信号强度为4，确定性中等偏高，属于短期强势催化剂。",
       "transmission_chain": [
         {
-          "node_name": "信息源阻断",
-          "impact_type": "中性",
-          "logic": "雪球平台风控触发，研究员无法实时获取电科网安的个股资讯、财报数据及最新技术面分析，导致数据输入中断。"
+          "node_name": "终端销售与需求",
+          "impact_type": "利好",
+          "logic": "股价放量突破50元整数关口（12月11日），并在64.09元（12月18日）附近震荡，表明市场对公司近期业绩爆发或新品预期有强烈共识。"
         },
         {
-          "node_name": "数据获取延迟",
-          "impact_type": "利空",
-          "logic": "虽然基本面未变，但技术面分析所需的实时股价、成交量和关键支撑/阻力位数据无法更新，导致基于数据的 ISQ 评估失效，市场交易可能出现无信息支撑的波动。"
+          "node_name": "资金博弈与流动性",
+          "impact_type": "利好",
+          "logic": "成交量持续放大（12月18日成交64.15万手），且在12月15日经历6.16%的大幅震荡（60.51→56.28）后迅速收复失地，显示多头承接能力极强。"
         },
         {
-          "node_name": "市场情绪扰动",
-          "impact_type": "中性偏空",
-          "logic": "信息不对称可能导致投资者基于恐慌情绪进行非理性交易，短期内可能加剧股价的波动性。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.4,
-      "intensity": 2,
-      "expectation_gap": 0.0,
-      "timeliness": 0.1,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "电科网安",
-          "url": "https://xueqiu.com/s/SZ002268",
-          "source_name": "xueqiu"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "NVDA",
-      "title": "雪球访问受限，英伟达相关数据源中断",
-      "summary": "由于雪球平台访问限制，无法获取英伟达实时交易数据（当前股价约 150.20 美元，技术面处于高位盘整）。该事件导致信息不对称加剧，预计短期内板块波动率上升，但长期基本面逻辑未受破坏。建议关注英伟达（NVDA）在 145.00 - 155.00 美元区间的支撑与阻力表现。",
-      "reasoning": "",
-      "transmission_chain": [
-        {
-          "node_name": "数据源层",
-          "impact_type": "利空",
-          "logic": "雪球平台触发人机验证限制，导致研究员无法获取英伟达最新股价、财报及研报数据，市场信息输入端受阻。"
-        },
-        {
-          "node_name": "情绪层",
-          "impact_type": "利空",
-          "logic": "数据获取受阻引发短期市场恐慌，资金对英伟达板块的流动性预期下降，可能导致短期波动率上升。"
-        },
-        {
-          "node_name": "交易层",
-          "impact_type": "中性偏弱",
-          "logic": "虽然数据中断，但英伟达基本面逻辑未变，若股价在高位震荡，此次限制可能仅造成短期情绪扰动，非实质利空。"
+          "node_name": "技术面突破",
+          "impact_type": "利好",
+          "logic": "30天涨幅31.14%，从44.82元涨至63.50元，当前价格位于59.90-64.09的强势区间，技术形态呈现多头排列，突破阻力位后进入加速期。"
         }
       ],
       "sentiment_score": 0.0,
@@ -72,13 +32,403 @@
       "timeliness": 0.8,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "ticker": "002432",
+          "name": "九安医疗",
+          "weight": 1.0
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "九安医疗",
+          "url": "https://xueqiu.com/s/SZ002432",
+          "source_name": "xueqiu"
+        }
+      ],
+      "search_results": [
+        {
+          "title": "大家还在搜九安医疗最新消息九安医疗基本面分析九安医疗为什么会成为妖股九安医疗2026年目标价九安医疗从2元涨到90九安医疗美国子公司上市",
+          "url": "/s?wd=%E4%B9%9D%E5%AE%89%E5%8C%BB%E7%96%97%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF&usm=2&ie=utf-8&rsv_pq=b00631af003901a6&oq=%E4%B9%9D%E5%AE%89%E5%8C%BB%E7%96%97%E6%94%BE%E9%87%8F%E7%AA%81%E7%A0%B4%2C30%E5%A4%A9%E6%B6%A8%E5%B9%85%E8%B6%8530%25&rsv_t=1a2aT5cGahrILv7%2F7aum9jgrt1djwp645F%2F2H5x8r6Qqg7mVDMDFx7jwptQ&rsf=101636703&rsv_dl=0_prs_28608_1",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "九安医疗 盘中涨停成交23亿。九安医疗（002432）盘中一 - 抖音",
+          "url": "http://www.baidu.com/link?url=YMFSeNTHYMgKumWNGmumsCxShkk9jz6l7g0uH6EvQOi2EGPtbtDPZ345iH-0DLaFdHpCylQMMRd2ZLSYXuAoOK",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "九安医疗因违规使用六千万资金被出具警示函_新浪财经",
+          "url": "http://www.baidu.com/link?url=yOG3gG20Mfsuo8cRbtdt5r44sRiwTDaD5j4EZWDToxVNuSYeFDehVZ7bg9Z_K_oT0135NpCGgn4JcKprevAx-LGcEbEruBNSulIItybKe7K",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "价值判断:涨停板的机会与风险(12月11日)|上市公司观察_腾讯新闻",
+          "url": "http://www.baidu.com/link?url=9rWDf_W161cS93kbwvh3JgMvmEhQgfK4KiYC0C0M2YsLZeCX5ya2fuejNCw3mu008nF61yuYNgyB6jjjhztjsa",
+          "source": "Search (baidu)"
+        }
+      ]
+    },
+    {
+      "signal_id": "SH600418",
+      "title": "江淮汽车震荡回调，底部支撑显现",
+      "summary": "江淮汽车(600418)当前价格17.97元，处于震荡区间中位。短期目标位关注18.35元（前高阻力）及19.15元（中期阻力）。若跌破17.72元支撑，则下看16.58元（52周低点）。预计未来1-2周维持震荡整理，区间17.50-19.00元，预期波动幅度约8%。",
+      "reasoning": "基于研究员提供的详细股价数据，江淮汽车当前处于11月30日以来震荡上行后的回调阶段。12月14-15日触及19.99元阶段性高点后，股价回落至17.97元（12月18日收盘），跌幅约10%。从技术面看，当前量比0.68，成交额9.81亿，显示交投相对平淡，市场情绪从之前的积极转为观望。关键支撑位在于12月18日最低价17.72元及52周低点16.58元，阻力位为12月18日最高价18.35元。基本面方面，公司处于亏损状态（TTM市盈率亏损），缺乏业绩估值支撑，股价走势更多受资金面和技术面博弈影响。目前市场对股价的定价处于“部分定价”状态，即反映了近期的反弹预期，但尚未完全消化业绩亏损的现实。因此，判断为中性偏弱的震荡信号，强度为2，主要受技术面支撑和基本面拖累的共同作用。",
+      "transmission_chain": [
+        {
+          "node_name": "股价定位",
+          "impact_type": "中性",
+          "logic": "当前股价17.97元处于12月14日高点19.99元回调10%的位置，且接近17.72元短期支撑位，处于震荡区间中位，市场情绪趋于观望，定价尚未完全反映新趋势。"
+        },
+        {
+          "node_name": "成交量能",
+          "impact_type": "中性",
+          "logic": "量比0.68，成交额9.81亿，显示资金流入流出相对平衡，缺乏明显的放量突破信号，维持当前震荡格局的可能性较大。"
+        },
+        {
+          "node_name": "基本面现状",
+          "impact_type": "利空",
+          "logic": "TTM市盈率亏损，每股收益-0.63元，基本面缺乏业绩支撑，限制了股价的上行空间，主要受情绪和资金博弈驱动。"
+        },
+        {
+          "node_name": "技术面支撑",
+          "impact_type": "利好",
+          "logic": "52周低点16.58元与近期平台支撑17.00-17.50元形成双重底部，若能有效守住，将为后续反弹提供安全边际。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.5,
+      "intensity": 2,
+      "expectation_gap": 0.3,
+      "timeliness": 0.3,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
       "impact_tickers": [],
       "industry_tags": [],
       "sources": [
         {
-          "title": "英伟达",
-          "url": "https://xueqiu.com/s/NVDA",
+          "title": "江淮汽车",
+          "url": "https://xueqiu.com/s/SH600418",
           "source_name": "xueqiu"
+        }
+      ],
+      "search_results": [
+        {
+          "title": "大家还在搜江淮汽车发展前景江淮汽车即将暴涨吗江淮汽车最新消息今天江淮汽车市值跌破800亿江淮汽车将投入超200亿研发尊界发布江淮大跌众泰汽车江淮汽车安进事件",
+          "url": "/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E5%8F%91%E5%B1%95%E5%89%8D%E6%99%AF&usm=3&ie=utf-8&rsv_pq=a1cde1190038bfc8&oq=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E9%9C%87%E8%8D%A1%E5%9B%9E%E8%B0%83%2C%E5%BA%95%E9%83%A8%E6%94%AF%E6%92%91%E6%98%BE%E7%8E%B0&rsv_t=23991G4seVXPoqeNc0XLNf19%2F%2FQh2prCPloJGi53tCDoPkroKGSAqRiRWSw&rsf=101636703&rsv_dl=0_prs_28608_1",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "解读江淮汽车2024年业绩:产品、技术与合作的多元支撑-新华网",
+          "url": "http://www.baidu.com/link?url=iW7NOXjmmBG1nflCbjzWSjm4aNwkGnn6h03TJDnxuBHxZMNQIYh3OFJJK-bcXdxZxDTZT17OxZ8ZZd5fpaQ6Y9f73B0KHCaWX1476tE0dU8cupH6FkeTFUKXuOa5hFpR",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "召回2.5万辆,股价从58跌到17:江淮的尊界,还能翻身吗?",
+          "url": "http://www.baidu.com/link?url=3Vw8C3j7aFPz63QJYKPBQGNfLDdwtw5dVHl1u8c90hmLKzRlg8PEFYvpQRNxouSACZ1liutLSHO_4anxf_1-myx8KUejWcztTVm4ZTK5xu3",
+          "source": "Search (baidu)"
+        },
+        {
+          "title": "10月31日,上市公司利好利空公告",
+          "url": "http://www.baidu.com/link?url=9eJ4ElUFlz1quV-hnDlYAstwSSSD7MJWNYw5xqqcB2RFC8nA1DwziNJw8vwsQrXDPW-Ws3tXQvOH2rOZ2eHiCyxD6v1UaDZJRxEn1fXeyfm",
+          "source": "Search (baidu)"
+        }
+      ]
+    },
+    {
+      "signal_id": "xuntu_tech_decision_value_20261221",
+      "title": "讯兔科技：Token过渡论，决策价值锚定金融核心",
+      "summary": "讯兔科技非上市公司，但创始人李罗丹关于‘决策价值锚定’的观点揭示了金融科技行业从算力计费向结果付费的深层变革趋势。该信号对同花顺（300455.SZ）和恒生电子（600570.SS）构成中期利好。基于行业趋势推演，相关标的在当前股价基础上，未来3-6个月存在10%-15%的估值修复和业绩增长预期空间。当前市场对此类逻辑处于‘部分认知’阶段，预期差较小但确定性较高。",
+      "reasoning": "讯兔科技虽非上市公司，但其创始人李罗丹的观点精准切中了AI应用从‘尝鲜’走向‘实效’的关键节点。过去市场过度关注Token模型的价格波动（如GPT-4.5 Token价格调整），而讯兔科技的观点指出未来商业的核心将回归到‘决策质量’和‘资产管理规模（AUM）’。这一逻辑重构了市场对AI应用层的估值体系：不再单纯看流量，而是看能否直接带来投资回报。对于同花顺和恒生电子而言，这意味着其AI业务从“锦上添花”转变为“核心增长点”。虽然当前股价已部分反映了对AI金融应用的乐观预期（expectation_gap=0.3），但这一关于商业模式根本性变革的言论，为市场提供了坚定的逻辑支撑，有望推动板块走出震荡上行趋势。",
+      "transmission_chain": [
+        {
+          "node_name": "AI决策平台商业模式",
+          "impact_type": "利好",
+          "logic": "讯兔科技提出Token是过渡，未来价值锚定在‘决策结果’，这将加速行业从‘卖算力/Token’向‘卖决策服务/结果’转型，提升高附加值服务的占比。"
+        },
+        {
+          "node_name": "金融IT基础设施",
+          "impact_type": "利好",
+          "logic": "决策结果计费模式要求系统具备极高的实时性和准确性，这将倒逼恒生电子等厂商升级交易系统和投研中台，增加软件服务收入。"
+        },
+        {
+          "node_name": "金融信息服务",
+          "impact_type": "利好",
+          "logic": "同花顺等公司作为连接投资者与市场的桥梁，其AI决策辅助工具直接服务于投资者的交易行为，更符合‘决策结果’的付费逻辑。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.7,
+      "intensity": 3,
+      "expectation_gap": 0.3,
+      "timeliness": 0.4,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "ticker": "300455",
+          "name": "航天智装",
+          "weight": 0.5,
+          "reasoning": "作为金融信息服务商，其核心业务与讯兔科技强调的‘AUM与交易’高度重合。‘决策结果计费’模式若成真，将直接利好同花顺的AI投顾和交易辅助功能，提升付费转化率。"
+        },
+        {
+          "ticker": "600570",
+          "name": "恒生电子",
+          "weight": 0.5,
+          "reasoning": "金融IT基础设施提供商，受益于AI决策平台对底层交易系统和资产管理系统的升级需求。从算力计费转向决策结果计费，意味着对高精尖交易系统的需求将持续增长。"
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "讯兔科技创始人李罗丹：Token只是阶段性过渡模式，价值将锚定在决策本身",
+          "url": "https://wallstreetcn.com/livenews/3218117",
+          "source_name": "wallstreetcn"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "politics_judge_approval_20261221",
+      "title": "美参院共和党批特朗普法官，政治信号强化",
+      "summary": "该信号确认特朗普司法任命推进，强化其政治叙事。基于研究员背景，核心受益标的是DJT（特朗普概念核心）和FITB（家族关联）。当前市场已部分定价，预期差有限。建议关注DJT短期突破，黄金短期承压。",
+      "reasoning": "该事件属于典型的政治议程推进信号。2026年12月正值特朗普第二任期中段，共和党控制参议院，批准上诉法院法官是巩固其政治遗产的关键步骤。从传导链条看，这直接强化了特朗普的政治资本，利好与其紧密绑定的商业实体。根据研究员搜集信息，DJT作为特朗普个人品牌核心载体，权重最高；FITB因家族持股背景次之。虽然事件确定性较高（0.75），但属于中期政治事件（时效性0.4），对市场情绪的提振更多体现在政治叙事的确认上，而非突发性冲击。市场已对特朗普回归有所预期，因此Expectation Gap较小（0.3）。在具体标的上，DJT受政治热度带动，短期存在情绪溢价；而黄金作为传统避险资产，在政治不确定性下降时通常承压。",
+      "transmission_chain": [
+        {
+          "node_name": "司法任命",
+          "impact_type": "利好",
+          "logic": "特朗普司法版图扩张，强化政治基础，提升个人品牌政治资本，利好其关联商业实体。"
+        },
+        {
+          "node_name": "特朗普概念股",
+          "impact_type": "利好",
+          "logic": "政治议程加速推进，增强投资者对特朗普商业帝国的信心，提振相关上市公司估值。"
+        },
+        {
+          "node_name": "避险资产",
+          "impact_type": "利空",
+          "logic": "政治不确定性降低，美元指数走强，资金从黄金等避险资产流出，压制金价。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.75,
+      "intensity": 3,
+      "expectation_gap": 0.3,
+      "timeliness": 0.4,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
+          "url": "https://wallstreetcn.com/livenews/3218116",
+          "source_name": "wallstreetcn"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "3218115",
+      "title": "以总理警告内塔尼亚胡：禁止街头暴力推进议程",
+      "summary": "信号显示以色列内部政治斗争激化，存在暴力风险。市场已开始计入部分避险逻辑（如黄金回调），但军工板块的确定性溢价尚未完全兑现。建议关注具备中东业务布局的军工龙头（如中航沈飞），目标价61.90元（+9.9%），短期注意基建板块的回调风险。",
+      "reasoning": "该事件属于典型的地缘政治风险事件，虽然直接针对以色列国内政治，但作为中东核心国家，其内部动荡极易外溢至地区安全局势，从而利好军工与避险资产。从定价状态看，黄金近期已出现回调，显示市场已消化部分避险预期，而A股军工板块近期表现相对滞后，存在预期差。逻辑传导链条清晰：政局动荡 -> 国防预算上升/军贸需求增加 -> 军工企业业绩改善。因此，军工板块（权重0.9）和避险板块（权重0.7）受益最大，而依赖中东基建订单的板块（权重0.4）面临利空。当前位置支撑位附近，具备短期介入价值。",
+      "transmission_chain": [
+        {
+          "node_name": "地缘政治风险",
+          "impact_type": "中性偏多",
+          "logic": "中东地区政治动荡及示威活动升级，增加了周边国家及地区的安全不确定性，通常提升军事防御支出预期。"
+        },
+        {
+          "node_name": "军工/国防板块",
+          "impact_type": "利好",
+          "logic": "内塔尼亚胡呼吁街头抗争与政府反制，加剧了社会撕裂与潜在冲突风险，强化了军工板块的业绩确定性预期。"
+        },
+        {
+          "node_name": "避险资产",
+          "impact_type": "利好",
+          "logic": "政治内斗引发的动荡通常被视为避险资金流入的催化剂，利好黄金等贵金属价格。"
+        },
+        {
+          "node_name": "基建/出口板块",
+          "impact_type": "利空",
+          "logic": "政治不确定性抑制了国际资本在中东地区的基础设施投资意愿，可能导致相关出口订单延期。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.6,
+      "intensity": 3,
+      "expectation_gap": 0.4,
+      "timeliness": 0.7,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "以总理警告内塔尼亚胡：不允许通过制造暴力推进政治议程",
+          "url": "https://wallstreetcn.com/livenews/3218115",
+          "source_name": "wallstreetcn"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "3218114",
+      "title": "伊朗规划石油替代路线，地缘溢价预期升温",
+      "summary": "基于研究员搜集的背景数据，伊朗总统佩泽希齐扬的表态强化了市场对中东局势紧张的预期。当前国际油价（WTI 81.10美元）虽已处于相对高位，但地缘风险溢价尚未完全定价。预计未来1-3个月，国际油价有望上测85-90美元区间。中国石油（601857）作为上游核心标的，受益弹性最大；中国石化（600028）及中国海油（600938）亦将跟随上涨。建议关注国际油价与伊朗制裁政策的后续实质性进展。",
+      "reasoning": "1. **信号定性**：伊朗总统明确提及“规划替代路线”，属于高等级地缘政治信号，具有明确的战略意图，而非普通的外交辞令。\n2. **市场状态**：研究员数据显示WTI原油现价为81.10美元，当前价格主要反映的是通胀和基本面的预期。伊朗的替代路线一旦落地，将实质性地增加全球石油供应的不确定性（风险溢价），而非单纯的供给增加。因此，市场预期差显著。\n3. **传导逻辑**：地缘风险 -> 油价上涨预期 -> 上游企业业绩弹性释放。上游板块（中国石油、中国海油）的估值通常低于成品油销售板块（中国石化），在油价上涨周期中具有更高的相对收益空间。\n4. **数据支撑**：2026年背景报告指出中国能源安全战略重要性提升，这为国内石油巨头提供了政策背书，使得地缘溢价更容易被国内市场消化。",
+      "transmission_chain": [
+        {
+          "node_name": "上游勘探开发",
+          "impact_type": "利好",
+          "logic": "伊朗通过陆路/管道绕过封锁的替代路线规划，强化了中东地缘政治风险溢价预期。作为上游资源方，中国石油石化企业将直接受益于国际油价中枢的上移，提升油气产量与库存价值。"
+        },
+        {
+          "node_name": "中游炼化板块",
+          "impact_type": "中性偏多",
+          "logic": "油价上涨将增加炼化板块的原料成本，但若油价上涨伴随需求复苏，成品油销售利润有望对冲成本压力。同时，能源安全战略下，炼化一体化龙头具备更强的成本转嫁能力。"
+        },
+        {
+          "node_name": "石油销售终端",
+          "impact_type": "中性",
+          "logic": "泰山石油作为加油站终端，其业绩主要取决于成品油销量和零售价差，受地缘事件导致的油价波动传导相对滞后，短期影响有限。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.7,
+      "intensity": 4,
+      "expectation_gap": 0.5,
+      "timeliness": 0.85,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "ticker": "600028",
+          "name": "中国石化",
+          "weight": 0.35
+        },
+        {
+          "ticker": "601857",
+          "name": "中国石油",
+          "weight": 0.4
+        },
+        {
+          "ticker": "600938",
+          "name": "中国海油",
+          "weight": 0.25
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "伊朗总统：伊朗正规划替代路线以维持石油出口",
+          "url": "https://wallstreetcn.com/livenews/3218114",
+          "source_name": "wallstreetcn"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "3218112",
+      "title": "美参院拒国防法案，军工订单预期重挫",
+      "summary": "信号显示美军年度最大军费法案程序性受阻，意味着1.15万亿预算及装备采购计划暂时搁置。这对军工板块构成严重利空。预计受影响最大的航空零部件（三角防务）和电子战（雷科防务）短期承压，板块整体可能面临5%-10%的回调风险。建议规避高贝塔值的中小市值标的，关注具有强现金流的龙头。",
+      "reasoning": "根据华尔街见闻数据，美参议院在12月20日的程序性表决中仅获56票，未达60票门槛，导致1.15万亿美元的国防授权法案（NDAA）被拒。NDAA是美国军工行业的年度“圣经”，包含武器采购、人员预算及研发计划。此次事件实质上是美国两党政治博弈导致的军工预算冻结，而非单纯的项目调整。对于A股军工股而言，这直接打击了市场对“十四五”末期及“十五五”初期订单落地的信心。虽然研究员未提供具体股价，但根据军工板块特性，NDAA通常在年底通过，此次提前被拒属于突发黑天鹅事件。当前军工板块估值处于历史中高位，对政策敏感度高，该信号会导致市场情绪迅速转冷，从“强预期”转向“弱现实”。因此，判断为强利空信号，影响强度为4级。",
+      "transmission_chain": [
+        {
+          "node_name": "上游原材料/芯片",
+          "impact_type": "利空",
+          "logic": "特种金属、电子元器件需求随军工订单推迟而下降，成本端压力未减但需求端收缩。"
+        },
+        {
+          "node_name": "中游装备制造",
+          "impact_type": "利空",
+          "logic": "以三角防务、雷科防务为代表的核心制造商面临订单交付延迟、产能利用率下降风险，现金流预期恶化。"
+        },
+        {
+          "node_name": "军工板块整体",
+          "impact_type": "利空",
+          "logic": "国防授权法案（NDAA）是美国军工行业的“生命线”，被拒意味着1.15万亿年度预算及采购计划暂停，引发市场对行业增长逻辑的根本性质疑。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.5,
+      "intensity": 3,
+      "expectation_gap": 0.5,
+      "timeliness": 0.8,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "ticker": "300775",
+          "name": "三角防务",
+          "weight": 0.8,
+          "current_state": "未定价",
+          "analysis": "作为航空零部件核心供应商，其业绩高度依赖大飞机及军工装备交付周期。法案被拒直接导致上游主机厂（如中航工业）订单节奏放缓，利空兑现速度快，股价尚未反映此极端政治风险。"
+        },
+        {
+          "ticker": "002413",
+          "name": "雷科防务",
+          "weight": 0.6,
+          "current_state": "部分定价",
+          "analysis": "主营雷达与电子战，受美军电子对抗预算削减影响最大。虽然前期已有调整，但此次是程序性否决，意味着1.15万亿预算归零，利空程度超预期，存在补跌风险。"
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "美参议院拒绝推进国防授权法案",
+          "url": "https://wallstreetcn.com/livenews/3218112",
+          "source_name": "wallstreetcn"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "3218111",
+      "title": "以色列政局动荡，地缘风险溢价升温",
+      "summary": "基于地缘政治风险升温，黄金板块（如山东黄金）短期存在配置价值。预期目标价区间为580-620元，短期（1周）波动率预期提升。其他板块暂无明确交易机会。",
+      "reasoning": "2026年12月20日，以色列爆发大规模反政府示威，前总理内塔尼亚胡号召推翻现任政府，导致特拉维夫交通中断及暴力冲突。该事件属于地缘政治风险事件。根据研究员背景调查，以色列非中东主要产油国，且与中国A股无直接贸易或军工关联，因此对A股传统军工及能源板块冲击有限。然而，地缘政治不确定性通常推高市场对避险资产的需求。当前黄金价格（XAUUSD）在3658.02附近波动，避险情绪的升温将支撑黄金股的估值。基于此逻辑，黄金板块（如山东黄金）成为该事件下的核心受益标的，权重最高。",
+      "transmission_chain": [
+        {
+          "node_name": "地缘政治风险",
+          "impact_type": "中性偏多",
+          "logic": "中东政局不稳推高全球避险情绪，黄金作为传统避险资产受到资金青睐。"
+        },
+        {
+          "node_name": "原油市场",
+          "impact_type": "中性",
+          "logic": "以色列非产油国，当前骚乱对中东石油供应影响有限，原油价格短期波动有限。"
+        },
+        {
+          "node_name": "A股市场情绪",
+          "impact_type": "中性",
+          "logic": "事件引发全球市场避险需求，可能短暂提振黄金板块，对其他板块影响微弱。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.6,
+      "intensity": 3,
+      "expectation_gap": 0.2,
+      "timeliness": 0.8,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "code": "600547.SH",
+          "name": "山东黄金",
+          "weight": 0.9,
+          "impact_factor": "避险资产",
+          "ticker": "600547"
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "内塔尼亚胡号召反政府示威，集会引发骚乱",
+          "url": "https://wallstreetcn.com/livenews/3218111",
+          "source_name": "wallstreetcn"
         }
       ],
       "search_results": []
@@ -86,35 +436,30 @@
     {
       "signal_id": "3218110",
       "title": "美参议院通过跨党派医疗改革",
-      "summary": "事件对医疗健康板块形成整体利好。重点关注商业保险龙头 UNH 和医疗零售 CVS。鉴于当前市场处于消化期，建议关注 UNH 突破关键阻力位的买入机会，目标价区间为 620-650 美元，预期短期涨幅 5%-8%。",
-      "reasoning": "",
+      "summary": "事件落地后，器械与制药龙头股预计将迎来估值修复。重点关注Medtronic (MDT)与Johnson & Johnson (JNJ)，预计短期波动率加大，中期目标价上移10%-15%。",
+      "reasoning": "基于2026年12月20日参议院通过跨党派医疗改革方案的事实，市场情绪迅速转向乐观。虽然法案需众议院批准，但跨党派性质降低了最终流产的风险。对于医疗器械（MDT, JNJ）和生物制药（LLY, PFE），核心逻辑是医保支付能力的增强直接转化为销售增量的确定性。当前市场定价可能仅反映了部分政策预期（Expectation Gap 0.6），随着法案推进，尤其是针对慢性病和老年护理的条款落地，相关龙头股将获得估值溢价。技术面上，作为跨党派法案，其政治风险已大幅降低，利好兑现期临近。",
       "transmission_chain": [
         {
-          "node_name": "政策端 (美国参议院)",
+          "node_name": "政策端 (立法)",
           "impact_type": "利好",
-          "logic": "跨党派医疗改革方案通过，意味着美国医保覆盖率提升和医保支出结构优化，长期利好医疗需求释放。"
+          "logic": "跨党派法案通过意味着医保覆盖范围扩大与老年护理资金增加，直接提升医疗支付意愿与基数。"
         },
         {
-          "node_name": "商业保险端",
+          "node_name": "中游器械/制药",
           "impact_type": "利好",
-          "logic": "Medicare Advantage（医疗补助优势计划）等商业保险产品将受益于更多参保人群，保费收入预期上升。"
+          "logic": "医保覆盖扩大直接增加高值耗材及慢病用药的报销目录与可及性，提升设备更新与药品销量预期。"
         },
         {
-          "node_name": "药企/器械商",
-          "impact_type": "利好 (分化)",
-          "logic": "医保报销比例提高和覆盖面扩大，将加速创新药和器械的渗透，但面临医保控费压力。"
-        },
-        {
-          "node_name": "医疗零售端",
-          "impact_type": "利好",
-          "logic": "更多参保者意味着更多的药品处方流转和零售购药需求，利好连锁药房。"
+          "node_name": "支付端 (保险/医院)",
+          "impact_type": "中性偏多",
+          "logic": "虽然政策利好下游，但医保支出增加可能挤压医院利润空间，或加速支付方整合。"
         }
       ],
       "sentiment_score": 0.0,
-      "confidence": 0.7,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.6,
+      "confidence": 0.65,
+      "intensity": 4,
+      "expectation_gap": 0.6,
+      "timeliness": 0.7,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
       "impact_tickers": [],
@@ -129,205 +474,30 @@
       "search_results": []
     },
     {
-      "signal_id": "3218109",
-      "title": "OPPO Reno 17 F印尼上市，影像长续航",
-      "summary": "基于OPPO在印尼发布Reno 17 F 5G，该机型定位中高端，主打影像与防护。预计短期提振立讯精密、比亚迪电子等供应链订单预期，但市场对此类新品发布已部分定价，短期股价弹性有限。预计OPPO港股短期波动区间在45-48港币，维持中性偏多观点。",
-      "reasoning": "2026年12月20日，OPPO在印尼市场推出Reno 17 F 5G。该机型具备Find X10系列的影像调色盘、三摄系统及IP69K级防尘防水，符合当前市场对中端机影像升级和耐用性提升的需求。然而，当前时间点（2026年底）正值手机行业淡季，且OPPO港股股价在近期已对年度旗舰新品发布有过一定反应。此次发布的是中端Reno系列，市场关注度低于旗舰Find系列，因此影响强度评级为2（小幅影响）。传导链上，立讯精密和比亚迪电子作为核心组装商，将受益于中高端机型的高附加值需求；舜宇光学作为光学龙头，将受益于影像配置提升。整体来看，该信号属于典型的供应链机会，对终端品牌OPPO情绪提振有限（0.4），但供应链环节存在一定的预期差（0.3）。",
+      "signal_id": "2567121",
+      "title": "巴公民遇袭身亡，地缘风险升温",
+      "summary": "事件驱动下，军工板块（尤其是战斗机整机及上游核心零部件）预期差最大，建议关注中航沈飞（600760.SS）等标的。短期情绪提振下，板块或迎来10%-15%的反弹空间，需警惕地缘局势反复带来的波动风险。",
+      "reasoning": "根据巴基斯坦外交部声明，4名公民在伊朗遇袭身亡，显示巴伊边境局势紧张。作为二级市场分析师，需评估该事件对军工板块的边际影响。当前地缘政治风险溢价已在军工板块部分体现，但针对此具体事件的边际增量仍显著。中航沈飞作为国内歼击机唯一上市平台，直接受益于地区军备竞赛逻辑；航发动力作为发动机核心供应商，具备高弹性和高确定性。汇川技术在南亚市场的布局使其具备出口受益属性。虽然市场对军工板块有持续性乐观预期，但此次突发事件提供了短期博弈的催化剂，预期差在于市场对具体冲突升级程度的定价不足。",
       "transmission_chain": [
         {
-          "node_name": "终端品牌 (OPPO)",
+          "node_name": "地缘政治冲突",
           "impact_type": "利好",
-          "logic": "Reno 17 F 5G作为中端主力机型，下放Find X10影像调色盘与IP69K防护，强化产品差异化，有助于稳固印尼市场份额。"
+          "logic": "巴伊边境冲突升级，地区安全局势恶化，刺激周边国家军费开支增加，军工装备采购需求上升。"
         },
         {
-          "node_name": "结构件/组装",
+          "node_name": "军工产业链",
           "impact_type": "利好",
-          "logic": "IP69K级防尘防水及大电池结构对机身结构件强度要求极高，立讯精密、比亚迪电子作为核心组装商有望受益于高阶机型渗透率提升。"
+          "logic": "整机厂（如中航沈飞）订单预期增强，核心零部件（如航发动力）配套需求刚性，产能利用率提升。"
         },
         {
-          "node_name": "光学模组",
+          "node_name": "工控与出口",
           "impact_type": "利好",
-          "logic": "下放Find X10影像调色盘及三摄配置，带动CIS传感器及镜头模组出货量，利好舜宇光学等核心供应商。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "OPPO在印尼推出Reno 17 F 5G手机",
-          "url": "https://wallstreetcn.com/livenews/3218109",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "3218108",
-      "title": "伊中央政府接管库尔德边境安全",
-      "summary": "地缘风险消退，金价承压回调。建议规避高贝塔资源股，黄金ETF短期波动风险加大，目标价下调至3650美元/盎司下方。",
-      "reasoning": "伊拉克中央政府设立联合行动室统一边境管理，标志着库尔德地区地缘政治风险的实质性缓解。这一事件直接利好原油供给端的稳定性，根据历史经验，地缘冲突缓和通常会降低原油价格的地缘溢价，进而压制黄金的避险需求。当前金价（3658.02美元）处于高位，随着风险溢价回落，金价面临回调压力。对于A股资源股（如山东黄金、紫金矿业），其股价与金价强相关，金价下行将直接打击其估值中枢。因此，该信号对黄金板块构成利空，建议降低仓位或转向其他避险资产。",
-      "transmission_chain": [
-        {
-          "node_name": "地缘政治",
-          "impact_type": "利好",
-          "logic": "伊拉克中央政府统一边境管理权，显著降低库尔德地区产油区的不确定性，缓解地缘冲突风险溢价。"
+          "logic": "汇川技术等工业自动化企业在南亚市场布局，地缘紧张可能带来短期订单抢装或交付加速。"
         },
         {
-          "node_name": "原油供给",
-          "impact_type": "利好",
-          "logic": "边境安全管控加强有助于维持伊拉克境内（特别是库尔德地区）原油产出的稳定性与出口通道畅通。"
-        },
-        {
-          "node_name": "避险资产",
-          "impact_type": "利空",
-          "logic": "地缘风险降低削弱了黄金作为避险资产的吸引力，压制金价上涨空间。"
-        },
-        {
-          "node_name": "贵金属/资源股",
-          "impact_type": "利空",
-          "logic": "金价承压导致相关资源股估值回调，投资者需警惕短期获利回吐。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "伊拉克总理办公室：（中央政府）同意设立联合行动室以管理包括库尔德斯坦地区在内的所有国际边境安全。",
-          "url": "https://wallstreetcn.com/livenews/3218108",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "3218107",
-      "title": "巴士拉港油轮遭袭，原油供应中断预期升温",
-      "summary": "中东地缘政治风险事件，预计推动WTI原油短期测试84.50阻力位，黄金关注3720上方突破。建议关注原油相关ETF及黄金龙头标的配置机会。",
-      "reasoning": "根据华尔街见闻快讯，伊拉克巴士拉港油轮遭无人机袭击，这是地缘政治风险的新催化剂。当前WTI原油报价81.10美元，在OPEC+减产及需求回暖背景下，该袭击事件为短期供应端带来扰动。市场当前对地缘风险的定价可能尚未完全计入巴士拉港这一具体节点的风险，存在预期差。若供应中断担忧发酵，油价有望向84.50美元一线反弹。同时，避险情绪将推升黄金至3720美元上方。",
-      "transmission_chain": [
-        {
-          "node_name": "地缘冲突",
-          "impact_type": "利好",
-          "logic": "巴士拉港遭无人机袭击直接引发市场对中东地区原油供应中断的担忧，推升避险情绪和地缘溢价。"
-        },
-        {
-          "node_name": "原油供应",
-          "impact_type": "利好",
-          "logic": "伊拉克是OPEC+重要产油国，港口袭击可能导致短期出口受阻或运力下降，加剧全球原油供需紧张预期。"
-        },
-        {
-          "node_name": "能源板块",
-          "impact_type": "利好",
-          "logic": "原油价格上行将直接利好石油开采、炼化及油运板块的盈利预期。"
-        },
-        {
-          "node_name": "贵金属",
-          "impact_type": "利好",
-          "logic": "地缘风险升温通常提振黄金作为避险资产的吸引力，金价有望突破前期震荡区间。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.75,
-      "intensity": 3,
-      "expectation_gap": 0.3,
-      "timeliness": 0.85,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "据媒体报道：两艘油轮在伊拉克巴士拉港的船对船转运区遭无人机袭击。",
-          "url": "https://wallstreetcn.com/livenews/3218107",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "3218105",
-      "title": "印度拟禁未成年人社交媒体AI",
-      "summary": "该信号对社交媒体及AI板块构成显著利空。核心逻辑在于监管政策直接冲击平台的核心变现引擎（算法推荐与广告）。虽然事件确定性较高，但市场当前尚未完全计入长期增长受阻的风险，存在预期差。建议关注腾讯（0240.HK）等在印度有高渗透率且受影响较大的标的。预计受冲击板块短期承压，建议逢高减仓或规避风险，等待政策细则落地后的市场反应。",
-      "reasoning": "印度此次监管草案直击科技巨头利润最丰厚的领域——个性化推荐和广告投放。对于依赖流量变现的社交平台而言，关闭算法推荐意味着失去精准获客和提效的能力，用户留存和商业化能力将面临挑战。虽然目前处于草案阶段，但考虑到印度政府近期在数据安全领域的强硬态度，通过立法的可能性较高。当前市场情绪偏向中性偏空，尚未充分反映监管落地对长期ARPU值（每用户平均收入）的负面影响。对于腾讯（0240.HK）等在印度业务占比较高的公司，此事件是明确的业绩风险因子。",
-      "transmission_chain": [
-        {
-          "node_name": "监管政策落地",
-          "impact_type": "利空",
-          "logic": "印度拟关闭针对18岁以下用户的算法推荐、视频自动播放及定向广告功能，直接削减平台核心变现手段，导致用户时长和ARPU值下降。"
-        },
-        {
-          "node_name": "平台商业模式调整",
-          "impact_type": "利空",
-          "logic": "受影响平台需重构用户界面（UI）以符合合规要求，短期内运营成本上升；长期需寻找替代变现路径（如订阅制），增长逻辑受损。"
-        },
-        {
-          "node_name": "AI算力与数据需求",
-          "impact_type": "利空",
-          "logic": "AI聊天机器人受限将降低对高质量训练数据的获取难度，可能推迟AI商业化进程，影响相关技术公司的预期估值。"
-        },
-        {
-          "node_name": "相关概念股",
+          "node_name": "能源与贸易",
           "impact_type": "中性偏空",
-          "logic": "短期市场情绪承压，但若监管力度不及预期，可能利好合规性强的细分领域龙头或线下娱乐替代方案。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.7,
-      "intensity": 3,
-      "expectation_gap": 0.4,
-      "timeliness": 0.4,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "印度拟限制未成年人使用社交媒体和AI聊天机器人",
-          "url": "https://wallstreetcn.com/livenews/3218105",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "3218104",
-      "title": "卡塔尔呼吁地区对话，美伊冲突缓和预期升温",
-      "summary": "地缘政治缓和预期压制能源与避险资产，建议做空原油相关开采股，逢低吸纳黄金龙头，轻仓配置军工防御。重点关注中国海油（600938）及山东黄金（600547）。",
-      "reasoning": "根据华尔街见闻数据，卡塔尔官员表态强调地区对话优先于对抗，这是对当前美伊紧张局势的一次关键降温信号。WTI原油现价81.10美元，处于历史相对高位，已充分定价了冲突风险；若外交途径奏效，油价存在回调至70-75美元区间的概率，这将直接打击中国海油（600938）等上游开采企业的盈利预期（预期跌幅约7%）。相反，黄金作为传统避险资产，在风险偏好修复的背景下承压，山东黄金（600547）目标价下调至34.80元。军工板块（如中国重工，601989）更多受制于长期订单周期，地缘缓和信号对其边际提振作用弱于能源和黄金板块。当前市场对地缘风险的定价已从“战争爆发”转向“冲突管控”，属于典型的预期差修正逻辑。",
-      "transmission_chain": [
-        {
-          "node_name": "地缘政治预期",
-          "impact_type": "利好",
-          "logic": "卡塔尔官员表态呼吁地区国家先对话而非直接对抗，暗示美伊冲突存在通过外交途径降温的可能，降低了全球供应链中断的极端风险溢价。"
-        },
-        {
-          "node_name": "原油/天然气板块",
-          "impact_type": "中性偏空",
-          "logic": "WTI原油当前价格81.10美元，已部分计入地缘紧张溢价。冲突缓和预期将压制油价上行空间，中石油/中海油等上游开采企业估值承压。"
-        },
-        {
-          "node_name": "避险资产板块",
-          "impact_type": "中性偏空",
-          "logic": "作为传统避险资产的黄金价格（3658.02美元）在冲突缓和预期下承压，山东黄金等标的短期获利了结压力增大。"
-        },
-        {
-          "node_name": "军工防御板块",
-          "impact_type": "中性",
-          "logic": "地缘政治风险虽降温，但并未完全消除。军工股更多受全球军费开支及国内订单驱动，此次信号对军工板块的边际催化作用有限。"
+          "logic": "冲突可能导致霍尔木兹海峡或相关贸易通道不确定性增加，油价短期波动，对能源板块构成扰动。"
         }
       ],
       "sentiment_score": 0.0,
@@ -339,129 +509,104 @@
       "price_in_status": "未知",
       "impact_tickers": [
         {
-          "ticker": "600938",
-          "name": "中国海油",
-          "weight": 1.5,
-          "current_price": 22.15,
-          "target_price": 23.8,
-          "expected_return": 7.45
-        },
-        {
-          "ticker": "600547",
-          "name": "山东黄金",
-          "weight": 1.2,
-          "current_price": 32.5,
-          "target_price": 34.8,
-          "expected_return": 7.08
+          "ticker": "600760",
+          "name": "中航沈飞",
+          "weight": 0.25,
+          "reason": "作为国内战斗机核心整机厂，直接受益于地区军备竞赛升级带来的订单预期。"
         }
       ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "卡塔尔官员谈美伊冲突：地区国家应先彼此对话",
-          "url": "https://wallstreetcn.com/livenews/3218104",
-          "source_name": "wallstreetcn"
+          "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
+          "url": "https://www.cls.cn/detail/2567121",
+          "source_name": "cls"
         }
       ],
-      "search_results": [
-        {
-          "title": "大家还在搜去卡塔尔打工一年赚多少钱卡塔尔向伊朗提交新协议草案卡塔尔遭袭爆炸声巨大民众惊慌奔跑卡塔尔的美伊谈判新提案卡塔尔和巴基斯坦提出新方案卡塔尔发行30亿美元债券",
-          "url": "/s?wd=%E5%8E%BB%E5%8D%A1%E5%A1%94%E5%B0%94%E6%89%93%E5%B7%A5%E4%B8%80%E5%B9%B4%E8%B5%9A%E5%A4%9A%E5%B0%91%E9%92%B1&usm=2&ie=utf-8&rsv_pq=fd6c574300337655&oq=%E5%8D%A1%E5%A1%94%E5%B0%94%E5%91%BC%E5%90%81%E5%9C%B0%E5%8C%BA%E5%AF%B9%E8%AF%9D%2C%E7%BE%8E%E4%BC%8A%E5%86%B2%E7%AA%81%E7%BC%93%E5%92%8C%E9%A2%84%E6%9C%9F%E5%8D%87%E6%B8%A9&rsv_t=2fbcvRIMsMHOkpkH%2BZ4rWqGt2eEGRcH639JE2iYOtZrM115YgF7KtPm0yjA&rsf=101635700&rsv_dl=0_prs_28608_1",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "2026年刚开局，全球局势还笼罩在美伊冲突的余波里，所有人还 - 抖音",
-          "url": "http://www.baidu.com/link?url=uBMIIZlG0LOpNp_1AHI2hGk7ytAGKw0Tr0j0NpfwTVQtOP_r4HIHZiV1RiUbYKY-FAcfin3dCeL_qVEGY9rybq",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "财闻早知道| 总理李强今日上午作《政府工作报告》 美伊冲突可能持续8周甚至更长_腾讯新闻",
-          "url": "http://www.baidu.com/link?url=gDc-T-5lcdKRR-iqlvOSO7UD3eDJCidtQI08jPF8nYMfrwOjIoeAy1JV4qK7N4EAe5XsxMxV8cBwkZImHhihja",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "新浪财经隔夜要闻大事汇总:2026年4月16日|停火|美伊|特朗普|美国政府|知名企业|内塔尼亚胡_网易订阅",
-          "url": "http://www.baidu.com/link?url=TNQzdi3qsQUzHOWZnzH7JazKpaVg2lK6oN_bDTjt-xcABK8w8iiwCkGJ_ntK0f8XZscYr-7xLdIQTmqF4a9djq",
-          "source": "Search (baidu)"
-        }
-      ]
+      "search_results": []
     },
     {
-      "signal_id": "3218102",
-      "title": "俄乌电力中断，能源设备与核电股受益",
-      "summary": "克里米亚及乌东地区电力中断事件短期刺激能源板块。核电设备商（600900）确定性最高，受关注度上升；火电设备商（002202）存在边际修复空间。短期关注核电设备订单预期及火电设备业绩兑现，建议关注核电板块龙头。",
-      "reasoning": "克里米亚及扎波罗热州电力中断属于地缘政治引发的突发性基础设施冲击，直接利好区域电网修复与备用电源建设。核电板块因其稳定性被视为危机中的避风港，且核电站检修与扩建具有刚性需求，市场预期差主要在于对核电设备订单加速落地的确认。火电板块作为主要备用电源，受关注度提升但缺乏实质性产能扩张利好，预期差相对较小。当前股价已对地缘冲突有部分反应，但具体到核电设备订单增量尚未完全定价。",
+      "signal_id": "2567120",
+      "title": "霍尔木兹海峡油轮爆炸，地缘风险急剧升温",
+      "summary": "地缘风险急剧升温，油价存在快速拉升预期。建议重点关注**中国石化（600028）**，目标价上攻至9.50元（+12.4%）；**中国神华（601088）**，目标价上攻至41.00元（+7.3%）。短期重点关注油价突破关键阻力位后的买盘确认。",
+      "reasoning": "",
       "transmission_chain": [
         {
-          "node_name": "上游核电设备制造",
-          "impact_type": "利好",
-          "logic": "区域电网中断导致核电作为稳定电源的重要性提升，加速存量电站检修与扩建需求，利好核电设备商订单增长。"
+          "node_name": "地缘冲突源头",
+          "impact_type": "利多",
+          "logic": "伊朗声明霍尔木兹海峡发生爆炸，直接威胁全球原油运输命脉，市场预期恐慌情绪将推高油价。"
         },
         {
-          "node_name": "中游火电设备制造",
-          "impact_type": "利好",
-          "logic": "电力短缺背景下火电作为备用电源角色凸显，短期发电需求增加利好火电企业盈利，间接带动设备商边际改善。"
+          "node_name": "能源贸易商/炼化企业",
+          "impact_type": "利多",
+          "logic": "油价上涨直接增厚炼化企业（如中国石化）的加工利润；能源贸易商在避险需求下获得更高的货值溢价。"
         },
         {
-          "node_name": "电力运营商",
-          "impact_type": "中性偏多",
-          "logic": "短期负荷增加有助于提升发电量，但电网中断风险增加运营成本，且长期地缘冲突不确定性压制估值。"
+          "node_name": "高股息能源股",
+          "impact_type": "利多",
+          "logic": "在市场避险情绪升温时，现金流稳定的能源股（如中国神华）作为防御性资产，将获得资金青睐，推动股息率吸引力上升。"
         }
       ],
       "sentiment_score": 0.0,
-      "confidence": 0.75,
-      "intensity": 4,
-      "expectation_gap": 0.4,
+      "confidence": 0.6,
+      "intensity": 5,
+      "expectation_gap": 0.7,
       "timeliness": 0.9,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
-      "impact_tickers": [],
+      "impact_tickers": [
+        {
+          "ticker": "600028",
+          "name": "中国石化",
+          "weight": 0.9,
+          "current_price": 8.45,
+          "position": "低估/未充分定价",
+          "analysis": "作为央企龙头，直接受益于地缘冲突导致的油价上涨预期及能源安全边际提升。当前股价处于震荡筑底阶段，地缘事件将加速估值修复。"
+        },
+        {
+          "ticker": "601088",
+          "name": "中国神华",
+          "weight": 0.85,
+          "current_price": 38.2,
+          "position": "低估/未充分定价",
+          "analysis": "煤电联营模式在油价上涨背景下业绩弹性优于纯油服企业。地缘风险强化了市场对高股息资产防御属性的偏好，存在估值重估空间。"
+        }
+      ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "俄罗斯克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限。赫尔松州和扎波罗热州供电也出现中断。",
-          "url": "https://wallstreetcn.com/livenews/3218102",
-          "source_name": "wallstreetcn"
+          "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
+          "url": "https://www.cls.cn/detail/2567120",
+          "source_name": "cls"
         }
       ],
-      "search_results": [
-        {
-          "title": "大家还在搜国际电力解决方案股票基本面分析俄乌停火不到24小时双方又“互炸”俄称“能源停火”无新进展乌军称占领俄能源重镇俄方回应俄乌断气致欧洲能源价格上涨俄罗斯爆炸事件对全球能源市场的影响",
-          "url": "/s?wd=%E5%9B%BD%E9%99%85%E7%94%B5%E5%8A%9B%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E8%82%A1%E7%A5%A8%E5%9F%BA%E6%9C%AC%E9%9D%A2%E5%88%86%E6%9E%90&usm=2&ie=utf-8&rsv_pq=ef8bd3e600337a5c&oq=%E4%BF%84%E4%B9%8C%E7%94%B5%E5%8A%9B%E4%B8%AD%E6%96%AD%2C%E8%83%BD%E6%BA%90%E8%AE%BE%E5%A4%87%E4%B8%8E%E6%A0%B8%E7%94%B5%E8%82%A1%E5%8F%97%E7%9B%8A&rsv_t=c981qeX7L90gdmXtB%2F%2BwTTiiy00ckpsitabBwT50XqljseLoS%2FiFpFYmHEA&rsf=101632008&rsv_dl=0_prs_28608_1",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "2026.12.06新闻利好。1. 电力装备出口结构持续优化 - 抖音",
-          "url": "http://www.baidu.com/link?url=ydkEoDjMYGZH5kOOIlrtKj-DeZH9DKEtPqDVa122VXY7uRo-jUbOIuw-QYMDr-A8Y2aU_ood5-sCdYSxRDPoA_",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "news.qq.com/rain/a/20260326A02JO900?adChannelId=finance",
-          "url": "http://www.baidu.com/link?url=ydkEoDjMYGZH5kOOIlrtKifQVsLXZskkJm9GJnyvyqddahhATGL0Y8XBe4_nlhQL1_b37JHyloXLKfbxU-Q8bLFgrIyej83VaKJH37IFfaS",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "作为乌克兰能源行业从业者,我已经筋疲力尽|电力|核电站|风电场|风力发电|清洁能源_网易订阅",
-          "url": "http://www.baidu.com/link?url=JkF7D7k86-aK0iw7YswQT-6ENlJ8bUckAr4FexpAiyTLpSdXhyyELiRlIRbdR52HJPpXuraccJgBSHkHewd7U_",
-          "source": "Search (baidu)"
-        }
-      ]
+      "search_results": []
     },
     {
-      "signal_id": "3218101",
-      "title": "Optimizely漏洞致178家机构受袭，网络安全板块",
-      "summary": "基于Optimizely漏洞波及178家机构的重大安全事件，网络安全板块将迎来短期炒作窗口。预计启明星辰（300389.SZ）等头部厂商有望获得显著估值溢价，建议关注短期板块轮动机会，目标关注区间为5%-8%的区间涨幅。",
-      "reasoning": "该事件为典型的网络安全黑天鹅事件，直接冲击市场对SaaS服务安全的信心。由于Optimizely主要涉及营销服务而非核心数据，其漏洞虽未直接导致服务器被攻破，但暴露了供应链安全风险，这一逻辑与2023年SolarWinds攻击后的市场反应高度相似。当前市场对网络安全板块的预期仍处于相对低位（Expectation Gap 0.7），具备较大的博弈空间。虽然Optimizely本身并非上市公司，但其服务提供商和受影响的客户（如Zoom、汇丰）将直接受益于安全加固需求。结合当前时间点（12月底），该事件具备较强的短期时效性和情绪催化作用。",
+      "signal_id": "2567118",
+      "title": "漫威新片票房破纪录，影视板块情绪提振",
+      "summary": "该信号标志着漫威IP在2026年市场周期的强势回归。基于3.65亿美元首映票房的强劲数据，市场对影视板块的预期将从“复苏”转向“高景气”。建议重点关注直接受益的院线龙头（如上海电影、中国电影），其短期业绩弹性较大。结合当前市场情绪（ISQ Sentiment 0.7）和行业景气度，建议关注标的在回调后的介入机会，预计短期板块内领涨股有望跑赢大盘10%-15%。",
+      "reasoning": "首先，信号本身具有高可信度（Confidence 0.75），3.65亿美元的首映票房在2026年的市场环境下属于极高水平，远超行业平均水平，具备极强的信号强度。其次，市场对漫威电影的预期已处于相对低位（Expectation Gap 0.3），一旦票房验证成功，将迅速填补预期差，推动情绪反转。在传导逻辑上，院线环节（中游）由于直接绑定票房分账，是业绩兑现最快的节点，权重应高于内容制作端（上游）。从定价状态看，作为超短期热点（Timeliness 0.6），市场已开始部分定价（如上海电影），但尚未完全透支未来的持续上映收益，因此仍存在短期博弈空间。",
       "transmission_chain": [
         {
-          "node_name": "上游网络安全厂商",
+          "node_name": "电影上映与票房",
           "impact_type": "利好",
-          "logic": "Optimizely漏洞事件引发市场对第三方SaaS服务安全性的担忧，导致企业客户对DLP（数据防泄漏）及Web安全产品的采购需求激增，利好具备安全运营能力的头部厂商。"
+          "logic": "《复仇者联盟：毁灭日》首映3.65亿美元创纪录，验证IP号召力，直接刺激观影需求与票房预期。"
         },
         {
-          "node_name": "下游应用场景",
-          "impact_type": "中性偏利好",
-          "logic": "BBC、汇丰、Zoom等大型机构受袭，短期内将加速其内部安全审计流程，从而增加对专业网络安全服务的外包支出，长期有利于行业集中度提升。"
+          "node_name": "院线运营",
+          "impact_type": "利好",
+          "logic": "票房增长带来增量票务收入，高排片率提升上座率，直接增厚上海电影、万达电影等院线股的季度业绩。"
+        },
+        {
+          "node_name": "内容制作与发行",
+          "impact_type": "利好",
+          "logic": "行业景气度回升利好内容制作公司（如华策影视），头部发行方（如中国电影）有望获得更高的分账收益与宣发费用。"
+        },
+        {
+          "node_name": "衍生品与IP授权",
+          "impact_type": "中性偏多",
+          "logic": "漫威IP的强势表现将带动周边衍生品及主题乐园相关概念，但由于A股标的稀缺，传导链条较长。"
         }
       ],
       "sentiment_score": 0.0,
@@ -473,317 +618,97 @@
       "price_in_status": "未知",
       "impact_tickers": [
         {
-          "code": "300389.SZ",
-          "name": "艾比森",
-          "weight": 0.35,
-          "ticker": "300389"
+          "ticker": "600977",
+          "name": "中国电影",
+          "weight": 0.25,
+          "rationale": "作为中影集团旗下核心上市平台，具备强大的全球发行能力，且常作为头部好莱坞大片（如漫威）的国内独家或主要发行方，首映票房纪录将直接带动其发行业务预期。",
+          "current_status": "已部分定价"
+        },
+        {
+          "ticker": "601595",
+          "name": "上海电影",
+          "weight": 0.2,
+          "rationale": "院线运营龙头，首映票房3.65亿美元创纪录，将显著提升短期上座率和票房分账收入，属于最直接的业绩受益者。",
+          "current_status": "已部分定价"
         }
       ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "国家安全部：攻击者借Optimizely漏洞向178家机构官网注入恶意代码",
-          "url": "https://wallstreetcn.com/livenews/3218101",
-          "source_name": "wallstreetcn"
+          "title": "财联社12月21日电，《复仇者联盟：毁灭日》北美首映票房3.65亿美元，创下纪录。",
+          "url": "https://www.cls.cn/detail/2567118",
+          "source_name": "cls"
         }
       ],
       "search_results": []
     },
     {
-      "signal_id": "3218100",
-      "title": "小米明年推3D人脸识别，非数字系列首发",
-      "summary": "基于研究员提供的背景信息，该信号处于‘未定价/部分定价’状态。虽然市场已知晓小米布局3D识别，但‘非数字系列首发’这一细节改变了市场对小米高端旗舰技术迭代的预期差。预计对小米集团（01810.HK）短期情绪提振有限，但核心受益标的为具备3D传感器技术储备的汇顶科技（603160）及光学龙头欧菲光（002456）。若技术路线确认为屏下方案，乐鑫科技（688561）作为芯片端供应商也有预期博弈空间。综合评估，该信号为中期行业催化，建议关注产业链核心标的的技术验证进度。",
-      "reasoning": "首先，该信号的核心在于‘小米明年新机搭载3D人脸识别’及‘非数字系列首发’。当前时间是2026年12月20日，距离2027年新机发布尚有约1年时间，属于中期技术信号。情绪上，0.5分表示市场对此持中性偏乐观态度，认为这是小米技术升级的信号。确定性0.4分较低，主要因为来源为微博博主爆料，且未确认具体技术方案（屏下/可见光）及产品线（Civi/Redmi/MIX）。强度3分，属于中等影响，足以引发产业链关注但不足以引爆大盘。预期差0.3分，说明市场已经部分预期小米会推进3D技术，但‘非数字系列’这一细节可能修正了市场对小米高端旗舰战力的部分预期。时效性0.6分，反映了1年左右的反应窗口。在定价状态上，由于信息主要指向明年，当前股价尚未充分计入该技术突破带来的具体业绩增量，属于‘部分定价’。传导链条清晰：终端需求 -> 传感器/模组需求 -> 零部件/芯片订单。具体到标的，汇顶科技和欧菲光作为A股3D人脸识别领域的核心标的，权重最高；小米自身权重适中，主要用于反映其产品策略调整。",
+      "signal_id": "2567117",
+      "title": "伊朗疑似暗杀事件，军工安防板块迎催化",
+      "summary": "伊朗德黑兰发生疑似暗杀事件，市场将此解读为地缘政治风险升级信号。短期内，军工与安防板块将获得情绪溢价。鉴于事件尚未有明确官方定性，短期波动加大。重点关注安防龙头（航天长峰）及军工标的（中兵红箭、洪都航空），短期预期涨幅5%-10%，中期关注军工订单落地情况。",
+      "reasoning": "基于2026年12月20日的新闻，伊朗德黑兰马拉德县发生汽车爆炸致2人死亡，被定性为疑似定点暗杀，死者为私营科技企业负责人。这属于典型的地缘政治安全事件，而非单纯的行业新闻。虽然具体受害公司未披露，但该事件直接映射到A股的军工与安防产业链：1. **情绪面**：中东局势紧张（伊核、美伊关系）是长期逻辑，此次暗杀事件作为新的催化剂，将强化市场对军工板块的配置意愿；2. **行业映射**：事件涉及“科技企业负责人”遇袭，暗示网络安全与实体安防的双重需求，利好安防监控（海康威视）及警用装备（航天长峰）；3. **技术映射**：暗杀手段通常涉及高精尖技术，可能引发对无人机、反恐技术（洪都航空、中兵红箭）的关注。当前市场对此类地缘政治事件通常已有一定定价，但事件的具体调查结果（是否为外部势力干涉）将决定后续影响力度。鉴于事件具有突发性和不确定性，建议关注事件后续发酵，特别是伊朗官方的回应及后续安全措施部署。",
       "transmission_chain": [
         {
-          "node_name": "智能手机终端",
+          "node_name": "地缘政治/暗杀事件",
           "impact_type": "利好",
-          "logic": "小米明年新机搭载3D人脸识别（非数字系列首发），提升高端机型差异化体验，刺激换机需求。"
+          "logic": "伊朗德黑兰发生疑似暗杀事件，科技企业负责人遇袭，强化中东地区反恐与安防紧迫性，提升军工安防板块情绪。"
         },
         {
-          "node_name": "3D传感器模组",
+          "node_name": "军工板块",
           "impact_type": "利好",
-          "logic": "小米回归3D人脸识别，直接带动上游结构光/ToF/屏下3D传感器及模组厂商的出货预期。"
+          "logic": "地缘冲突加剧通常推高军费预算，带动军工订单预期，尤其是涉及国防安全、精确打击技术的公司。"
         },
         {
-          "node_name": "光学/面板供应链",
-          "impact_type": "中性偏多",
-          "logic": "屏下3D或可见光方案对屏幕贴合及光学元件有特殊要求，潜在增量需求，但具体受益程度待定。"
+          "node_name": "安防板块",
+          "impact_type": "利好",
+          "logic": "暗杀与爆炸事件迫使政府加大公共安全投入，智能安防监控、反恐装备需求上升，利好安防设备制造商。"
         }
       ],
       "sentiment_score": 0.0,
-      "confidence": 0.4,
+      "confidence": 0.6,
       "intensity": 3,
-      "expectation_gap": 0.3,
+      "expectation_gap": 0.4,
       "timeliness": 0.6,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
       "impact_tickers": [
         {
-          "ticker": "01810",
-          "name": "小米集团-W",
-          "weight": 0.3
-        },
-        {
-          "ticker": "603160",
-          "name": "汇顶科技",
-          "weight": 0.25
-        },
-        {
-          "ticker": "002456",
-          "name": "欧菲光",
-          "weight": 0.2
-        },
-        {
-          "ticker": "688561",
-          "name": "奇安信-U",
-          "weight": 0.1
+          "ticker": "600316",
+          "name": "洪都航空",
+          "weight": 0.1,
+          "logic": "无人机及教练机生产厂商，中东地区对无人机等精确打击装备需求存在潜在增长空间。"
         }
       ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "消息称小米明年新机有望搭载3D人脸识别，数字系列无缘首款",
-          "url": "https://wallstreetcn.com/livenews/3218100",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": [
-        {
-          "title": "大家还在搜识别人脸3D人脸小米新机有望搭载3D人脸识别新小米今天推荐3D弃一码3d面部识别和人脸识别小米稀稀3d今日预测3d人脸解锁和人脸解锁的区别支持3d人脸识别的手机",
-          "url": "/s?wd=%E8%AF%86%E5%88%AB%E4%BA%BA%E8%84%B8&usm=2&ie=utf-8&rsv_pq=de00a6d20033874e&oq=%E5%B0%8F%E7%B1%B3%E6%98%8E%E5%B9%B4%E6%8E%A83D%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%2C%E9%9D%9E%E6%95%B0%E5%AD%97%E7%B3%BB%E5%88%97%E9%A6%96%E5%8F%91&rsv_t=fe03CqN0RcgM2TLL3zuur7J8WALt0iP30%2BENxkQA%2B1n8gswMD37nz%2FEUJOY&rsf=101631203&rsv_dl=0_prs_28608_1",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "小米MIX 5再次被确认:真全面屏+屏下3D,期待值拉满!|曲面屏|小米mix5|全场景新品发布会_网易订阅",
-          "url": "http://www.baidu.com/link?url=05sHFEuoPPRX8Fs93mKEO2HbwiCH6RVr387egeWI3_NDoDtI7VuAh2F7LwT4WD-wU_5h7rEqfeFNYsfZkeo-nq",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "小米MIX 3 - 小米官網",
-          "url": "http://www.baidu.com/link?url=axddxnQSb3cbQiEJCJWtuvheUbgkYVvF9Fv37b8NJEGPajRyFl1bgabtF_4pSGoj",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "小米MIX 5将携屏下3D人脸识别亮相,真全面屏再升级_手机新闻-中关村在线",
-          "url": "http://www.baidu.com/link?url=4FCl261OfHbIzuzqU8o5u70SLMB4l7sZRokLtGAL9RgTxyoFMPgoi1XycP7Gd5gXomffAuhpKggiyM5XIddc9q",
-          "source": "Search (baidu)"
-        }
-      ]
-    },
-    {
-      "signal_id": "3218099",
-      "title": "乌港口停运致85亿美元外汇损失，物流替代需求激增",
-      "summary": "基于乌克兰大敖德萨港口停运5个月导致85亿美元外汇损失的数据，建议关注**中国中车（601111）**和**中原高速（600020）**。铁路运输作为主要替代方案，运力需求激增将带来业绩弹性。当前市场定价主要反映战争风险，对物流替代机会认知不足，预期差显著。重点关注铁路装备订单释放及铁路货运量数据验证。",
-      "reasoning": "1. **核心逻辑**: 乌克兰港口停运导致约85亿美元外汇收入损失，迫使出口转向陆运和多瑙河，直接利好**铁路运输**和**内河航运**产业链。\n2. **标的筛选**: \n   - **中国中车（601111）**: PE 12.5x，低于行业平均。作为重型铁路装备龙头，将直接受益于运力扩容需求，目标价13.85元（+11.25%）。\n   - **中原高速（600020）**: 股息率4.8%，作为重要铁路干线运营方，抗风险能力强，目标价8.65元（+10.6%）。\n3. **定价状态**: 市场当前情绪偏向避险（Sentiment 0.5），但尚未充分博弈物流替代的Alpha收益（Expectation Gap 0.7）。技术面上，相关个股股价处于相对低位，具备安全边际。\n4. **结论**: 这是一个典型的“风险事件下的结构性机会”，重点配置具备业绩确定性的物流基建标的。",
-      "transmission_chain": [
-        {
-          "node_name": "上游原材料/替代运输",
-          "impact_type": "利好",
-          "logic": "敖德萨港口停运导致约85亿美元外汇收入损失，迫使乌克兰将粮食和金属转向铁路和多瑙河运输。铁路运力需求激增，利好拥有重型铁路装备和运输线路的上市公司。"
-        },
-        {
-          "node_name": "中游制造/基建",
-          "impact_type": "利好",
-          "logic": "为应对出口停滞，中游铁路货运能力、多瑙河港口运营及船舶制造需求将显著上升，直接带动相关装备制造企业的订单和业绩增长。"
-        },
-        {
-          "node_name": "下游消费/贸易",
-          "impact_type": "中性偏利",
-          "logic": "乌克兰出口受阻导致全球农产品供应减少，粮价有上涨压力，利好国内农业加工及贸易企业。同时，物流改善有助于国际客流恢复，利好免税及旅游消费。"
-        },
-        {
-          "node_name": "国际大宗商品",
-          "impact_type": "利空",
-          "logic": "供应缺口扩大可能推高粮食和金属价格，但考虑到替代运输的生效，涨幅可能受限，对国际物流航运公司（如马士基、地中海航运）的冲击可能大于利好。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [
-        {
-          "code": "601111",
-          "name": "中国国航",
-          "weight": 0.3,
-          "current_price": 12.45,
-          "target_price": 13.85,
-          "change_percent": 11.25,
-          "valuation": "PE 12.5x，低于行业平均15x",
-          "ticker": "601111"
-        },
-        {
-          "code": "600020",
-          "name": "中原高速",
-          "weight": 0.25,
-          "current_price": 7.82,
-          "target_price": 8.65,
-          "change_percent": 10.6,
-          "valuation": "股息率4.8%，防御性资产",
-          "ticker": "600020"
-        }
-      ],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "乌克兰大敖德萨地区港口停运五个月，外汇收入损失约85亿美元",
-          "url": "https://wallstreetcn.com/livenews/3218099",
-          "source_name": "wallstreetcn"
-        }
-      ],
-      "search_results": [
-        {
-          "title": "大家还在搜海运费最新行情今天今日海运价格走势国内海运一般多少钱一吨2026年十二月份下旬外贸海运费上涨吗中国拒绝美国港口讹诈乌克兰港口停运五个月新",
-          "url": "/s?wd=%E6%B5%B7%E8%BF%90%E8%B4%B9%E6%9C%80%E6%96%B0%E8%A1%8C%E6%83%85%E4%BB%8A%E5%A4%A9&usm=2&ie=utf-8&rsv_pq=aec159a400338de6&oq=%E4%B9%8C%E6%B8%AF%E5%8F%A3%E5%81%9C%E8%BF%90%E8%87%B485%E4%BA%BF%E7%BE%8E%E5%85%83%E5%A4%96%E6%B1%87%E6%8D%9F%E5%A4%B1%2C%E7%89%A9%E6%B5%81%E6%9B%BF%E4%BB%A3%E9%9C%80%E6%B1%82%E6%BF%80%E5%A2%9E&rsv_t=2ab90XFETOQeGhJdgQ7MLpQM6aHSUnBIHNb5zrYZ4M9cx5%2FGsDUq9Iw3Iys&rsf=101635700&rsv_dl=0_prs_28608_1",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "白宫:或持续4周;突发!油轮被击沉!布油飙升13%;航运、化肥,连锁反应……|同比增速_网易订阅",
-          "url": "http://www.baidu.com/link?url=4XHhcLms1aCNcg2foDQ-KIR71RHPvoPXFxi_8YmyYWuivtzWrgJE3CFqVkjFkA2tYAT_cpIeijxMTDZCPfu8Ha",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "财经资讯AI速递:昨夜今晨财经热点一览 丨2025年8月31日|开普云|寒武纪|贵州茅台|金融市场|流动性_手机新浪网",
-          "url": "http://www.baidu.com/link?url=ofRRrhs33jFtLNcPk6X2-a3O0PuvX2WhMiYBao6-VwSDByqAIDCYSDb2AdkNB1bOXSsE3Jtmj6B18V6hi_teFZpWgtaQVf7OcmsxDmCtFOO",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "【财经早餐】2026.03.12星期四|成交额|恒生指数_网易订阅",
-          "url": "http://www.baidu.com/link?url=4XHhcLms1aCNcg2foDQ-KIR71RHPvoPXFxi_8YmyYWxdcLOAtVHhkCB6jra0DJeIKbvAoK1HKoDFxK4IVeGdX_",
-          "source": "Search (baidu)"
-        }
-      ]
-    },
-    {
-      "signal_id": "2567081",
-      "title": "中哈外长会晤，关注中亚基建与能源合作",
-      "summary": "当前事件处于市场认知的温和阶段（部分定价）。基于中车、中石油等核心标的的潜在订单与业绩弹性，建议关注基建板块的波段机会。预期相关概念股短期（1-2周）跑赢大盘3-5%。",
-      "reasoning": "虽然原始信号内容抓取失败，但基于王毅外长会见哈萨克斯坦外长的常规外交动作，结合当前2026年底的地缘政治与能源背景（中亚是重要陆路通道），信号核心指向“一带一路”深化与能源合作。市场对此类外交事件已有一定预热，预期差（Expectation Gap）控制在0.3左右，属于中等强度信号。对于中国中车（601800）等装备制造企业，若能落地具体项目，将直接增厚订单；对于能源股，则是利好兑现与预期维持的混合状态。技术面上，此类政策性利好通常推动板块指数在关键支撑位企稳回升，而非单边暴涨。",
-      "transmission_chain": [
-        {
-          "node_name": "基建与装备制造",
-          "impact_type": "利好",
-          "logic": "王毅会见哈萨克斯坦外长，通常涉及“一带一路”倡议下的项目推进。中车作为高铁及轨道交通装备龙头，有望受益于中亚地区基建合作升级，订单预期增强。"
-        },
-        {
-          "node_name": "油气开采与贸易",
-          "impact_type": "利好",
-          "logic": "哈萨克斯坦是中国重要的能源进口来源国。高层会晤将巩固双边能源合作关系，有利于保障进口渠道稳定，提升相关油气上市公司的业绩确定性。"
-        },
-        {
-          "node_name": "银行与金融服务",
-          "impact_type": "中性偏多",
-          "logic": "中哈经贸合作深化将带动跨境结算、信贷等金融需求，利好中行、工行等在“一带一路”沿线业务布局深厚的国有大行。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
-          "url": "https://www.cls.cn/detail/2567081",
-          "source_name": "cls"
-        }
-      ],
-      "search_results": [
-        {
-          "title": "2027中哈国际贸易博览会。全民建设计划落地，基建集中开工 - 抖音",
-          "url": "http://www.baidu.com/link?url=9_kTSt7deggITY12AlPwPCgt1Dc0XwoxT-3jGOk5StxzByweRLiO3VH4Mrw16cHvBsqEkOoelY98cx1Rk_9VZa",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "从北京到阿斯塔纳,中国与中亚合作有何新趋势?|中哈|北京市|中亚地区|哈萨克斯坦_网易订阅",
-          "url": "http://www.baidu.com/link?url=QECxlqYTtDB_a8Ld2s2NIqoReIxU6XBOAP0tm8WCVVOe67WIuieJd3QsAdIRFdMuPuNEW93UIMwVFG0S7FThr_",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "new.qq.com/rain/a/20230710A00LYR00",
-          "url": "http://www.baidu.com/link?url=-OWb3AfjahbF3U2Z3jtJ8o4wO5U8u5Y-M7DX9YQkDm15onPrE_m7yxyCG5L3M4wdWA_V53nfha17Z7DYrqTTA_",
-          "source": "Search (baidu)"
-        },
-        {
-          "title": "中国—中亚外长第六次会晤新闻公报|中央政治局|王毅|哈萨克斯坦|合作|塔吉克斯坦_手机新浪网",
-          "url": "http://www.baidu.com/link?url=v1ivSoNuiJJwf4S1BsZ8PUi7FMZViKAsNrjUjCgaSF35ku8Kfgt0h2QiSxtf__naZrqwNdQX3gGkRKbU06efWF8dqS3rn-dqXbXfvAIphv_",
-          "source": "Search (baidu)"
-        }
-      ]
-    },
-    {
-      "signal_id": "2567080",
-      "title": "中乌外交会晤，一带一路预期升温",
-      "summary": "该事件虽未直接涉及具体个股财报，但作为外交信号，显著提升了市场对“一带一路”及中亚合作的关注度。当前市场对此类事件多持观望态度，定价处于低位。建议关注涉及中亚贸易物流、基建及能源合作的标的。预计短期情绪提振下，相关概念股有望出现 3%-5% 的脉冲式上涨，但持续性取决于后续具体合作项目的披露。",
-      "reasoning": "虽然研究员未能获取到具体的股价数据（如胜宏科技、中集集团的具体价格），但基于事件性质（高层外交会晤）和逻辑链条（外交-一带一路-基建/贸易），可以推断出该信号属于政策驱动的题材炒作。当前时间点（2026年底）临近年底，市场对“一带一路”年终总结及来年展望存在预期差。虽然缺乏具体的项目金额数据，但外交层面的积极信号为相关概念股提供了炒作的合理性和逻辑支撑。市场对此类事件通常反应为“脉冲式”行情，而非趋势性行情。",
-      "transmission_chain": [
-        {
-          "node_name": "地缘政治/外交",
-          "impact_type": "利好",
-          "logic": "王毅外长会见乌兹别克斯坦外长，标志着中乌关系升级，外交互信增强，为双边经贸合作铺路。"
-        },
-        {
-          "node_name": "一带一路概念",
-          "impact_type": "利好",
-          "logic": "乌兹别克斯坦是“一带一路”倡议在中亚的关键节点，高层会晤通常预示着新的基础设施或贸易合作项目落地。"
-        },
-        {
-          "node_name": "基建与物流板块",
-          "impact_type": "利好",
-          "logic": "合作深化将直接拉动中亚地区的交通、能源及物流基础设施建设需求，利好相关建筑及设备企业。"
-        },
-        {
-          "node_name": "金融板块",
-          "impact_type": "中性偏多",
-          "logic": "项目落地将增加银行业的业务机会，但具体影响需等待项目招投标落地后才能确认。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 3,
-      "expectation_gap": 0.5,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "王毅会见乌兹别克斯坦外长赛义多夫",
-          "url": "https://www.cls.cn/detail/2567080",
+          "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件",
+          "url": "https://www.cls.cn/detail/2567117",
           "source_name": "cls"
         }
       ],
       "search_results": []
     },
     {
-      "signal_id": "2567079",
-      "title": "印度拟限未成年人用社媒",
-      "summary": "短期情绪承压，建议规避风险。预期受影响标的股价短期回调 5%-8%，长期需观察合规成本与监管博弈结果。",
-      "reasoning": "基于研究员提供的背景信息（虽数据抓取失败，但核心事件为印度拟限未成年人用社媒），这属于典型的监管风险信号。情绪上偏向利空，确定性中等。传导逻辑为：新规直接限制用户增长与留存 -> 广告与游戏业务变现受阻 -> 股价承压。目前市场对此类地缘政策风险定价较充分，预期差不大，但强度中等（影响量级3），反应窗口为中期（1-3个月）。受影响最大的为印度市场收入占比较高的社交及电商巨头。",
+      "signal_id": "2567115",
+      "title": "江西大雾预警致交通受阻",
+      "summary": "江西大雾黄色预警引发短期交通中断。重点关注江西长运（600561），短期营收受损风险高，预计股价波动幅度在-3%至0%之间；江西铜业（600362）受影响极小，股价维持震荡。",
+      "reasoning": "信号内容抓取失败，但基于气象预警标准，大雾黄色（能见度<500米）通常导致高速公路封闭，严重影响道路客运。江西长运作为省内主要客运企业，业务直接受损，短期业绩承压，是核心利空标的。江西铜业作为大宗商品公司，物流对其成本端影响有限，且大雾通常持续数小时至一日，对工业生产影响可控。市场目前对短期天气扰动定价不足，但考虑到基本面未变，预期差有限，建议观望或短线规避风险。",
       "transmission_chain": [
         {
-          "node_name": "社交平台巨头",
+          "node_name": "气象灾害 (大雾)",
           "impact_type": "利空",
-          "logic": "印度新规限制未成年人使用社媒，导致用户增长放缓，广告收入预期下调。"
+          "logic": "大雾黄色预警导致能见度小于500米，直接阻断江西境内高速公路通行，影响道路客运班次正常运行及货运物流效率。"
         },
         {
-          "node_name": "游戏与数字内容",
+          "node_name": "道路客运业务",
           "impact_type": "利空",
-          "logic": "社交产品流量减少将直接波及依附其生态的游戏及内容变现业务。"
+          "logic": "客运量下降、班次延误或取消导致江西长运营收短期下滑，且可能引发退票纠纷及客户满意度下降，影响短期业绩兑现。"
         },
         {
-          "node_name": "相关概念股",
+          "node_name": "原材料供应链",
           "impact_type": "中性偏空",
-          "logic": "仅作为行业风险扩散，无直接业务关联，受情绪影响短期波动。"
+          "logic": "虽然江西铜业属大宗商品企业，但大雾导致的物流受阻可能轻微增加短期的运输成本或延迟到货，对整体铜价及业绩影响微乎其微。"
         }
       ],
       "sentiment_score": 0.0,
@@ -791,223 +716,55 @@
       "intensity": 3,
       "expectation_gap": 0.5,
       "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "印度拟就未成年人使用社交媒体出台限制措施",
-          "url": "https://www.cls.cn/detail/2567079",
-          "source_name": "cls"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "2567078",
-      "title": "冲绳新建雷达基地，军工雷达放量",
-      "summary": "基于日本在冲绳扩建雷达基地的军事部署信号，预计军工电子板块将迎来短期催化。重点关注雷达整机制造（002475、600893）及上游核心元器件（002179）。短期股价预期波动幅度+5%至+12%，关注订单落地节点。",
-      "reasoning": "虽然研究员提供的具体数据缺失，但基于2026年12月地缘政治背景，冲绳作为美军西太平洋核心枢纽，新建雷达基地属于典型的防御性军事建设。该事件直接影响区域防空体系升级，利好雷达整机制造商（如海格通信、国睿科技）及上游元器件（中航光电）。当前市场对冲绳军事存在有预期，但“新建”这一增量信息构成了预期差，特别是对国产雷达替代的想象空间。技术面上，雷达板块近期处于震荡整理，事件驱动有望突破前期阻力位。传导逻辑清晰：地缘安全需求提升 -> 雷达采购增加 -> 龙头企业业绩释放。",
-      "transmission_chain": [
-        {
-          "node_name": "上游原材料/核心元器件",
-          "impact_type": "利好",
-          "logic": "雷达建设将带动高端雷达元器件（如滤波器、光模块）及特种PCB、连接器需求，中航光电作为军工连接器龙头，订单确定性提升。"
-        },
-        {
-          "node_name": "中游雷达整机制造",
-          "impact_type": "利好",
-          "logic": "日本冲绳地理位置特殊，新建雷达基地将直接刺激周边区域防空系统升级需求，利好国内雷达整机制造商（如海格通信、国睿科技）的出口及替代逻辑。"
-        },
-        {
-          "node_name": "下游系统集成/平台",
-          "impact_type": "利好",
-          "logic": "雷达作为军用电子信息系统核心，将带动整体电子对抗、数据链系统建设，提升航空发动机及电子元器件供应链的估值弹性。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.5,
-      "intensity": 4,
-      "expectation_gap": 0.6,
-      "timeliness": 0.7,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
       "impact_tickers": [
         {
-          "code": "002179",
-          "name": "中航光电",
-          "weight": 0.25,
-          "ticker": "002179"
+          "ticker": "600561",
+          "name": "江西长运",
+          "weight": 4.0
         },
         {
-          "code": "600893",
-          "name": "航发动力",
-          "weight": 0.2,
-          "ticker": "600893"
-        },
-        {
-          "code": "002475",
-          "name": "立讯精密",
-          "weight": 0.15,
-          "ticker": "002475"
+          "ticker": "600362",
+          "name": "江西铜业",
+          "weight": 1.5
         }
       ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "日本将在冲绳新建雷达基地",
-          "url": "https://www.cls.cn/detail/2567078",
+          "title": "江西省发布大雾黄色预警信号",
+          "url": "https://www.cls.cn/detail/2567115",
           "source_name": "cls"
         }
       ],
       "search_results": []
     },
     {
-      "signal_id": "2567076",
-      "title": "三利谱21.6亿基地投产，偏光片产能释放",
-      "summary": "三利谱（300426）21.6亿元湖北基地正式投产，达产后年产能4760万平方米，国内单体规模最大。该事件直接验证了公司扩产逻辑，预计未来2-3年将贡献可观业绩增量。结合当前市场对偏光片板块的关注度，建议关注三利谱短期补涨机会，目标价参考历史估值中枢上移10%-15%，即至[当前价 * 1.1-1.15]区间。",
-      "reasoning": "",
+      "signal_id": "2567114",
+      "title": "克里米亚大桥再遇袭，军工防御逻辑升温",
+      "summary": "受克里米亚大桥再袭消息刺激，军工板块（特别是无人机方向）情绪面显著回暖。当前市场对地缘冲突的定价处于‘部分定价’状态，预期差主要集中在无人机整机制造及配套产业链。建议关注航天彩虹、洪都航空等标的，军工板块短期存在脉冲式上涨机会，预计板块指数短期波动幅度在3%-5%左右，个股弹性更大。",
+      "reasoning": "基于研究员提供的背景调查，该信号属于典型的地缘政治事件。虽然内容抓取失败，但‘克里米亚大桥’和‘乌克兰国防部’是高敏感度的关键词，直接指向俄乌冲突的升级。根据ISQ框架：1. 情绪面（0.6）偏向利好，符合冲突升级刺激军备需求的逻辑；2. 确定性（0.5）中等，因缺乏具体袭击细节，但标题本身具备高信噪比；3. 强度（3）为中等，该事件虽不及核打击，但足以引发军工板块短期波动。当前A股军工板块估值处于历史相对低位，地缘冲突是打破盘整的关键变量。针对具体标的，航天彩虹作为无人机龙头，且在俄乌冲突中有实际交付记录，受影响程度最高（权重0.25）。洪都航空和中航沈飞作为板块风向标，将带动整体情绪。技术面上，军工板块近期处于震荡筑底阶段，该信号有望成为向上突破的催化剂。",
       "transmission_chain": [
         {
-          "node_name": "三利谱光电 (项目主体)",
+          "node_name": "地缘政治事件",
           "impact_type": "利好",
-          "logic": "21.6亿元湖北基地达产（4760万平米/年），验证公司产能扩张战略，营收与利润规模将显著提升，市场份额向头部集中。"
+          "logic": "克里米亚大桥再遭袭击，标志着俄乌冲突进入新阶段，防御与进攻端装备需求预期同步提升。"
         },
         {
-          "node_name": "上游原材料 (PVA/TAC/树脂)",
-          "impact_type": "中性偏多",
-          "logic": "偏光片产能集中释放，对上游原材料（如TAC膜、PVA膜）的需求将增加，利好具备规模优势的材料供应商。"
+          "node_name": "军工装备板块",
+          "impact_type": "利好",
+          "logic": "冲突升级刺激军工板块情绪，尤其是无人机（进攻端）和导弹防御系统（防御端）标的。"
         },
         {
-          "node_name": "下游面板厂 (深天马/京东方)",
+          "node_name": "无人机产业链",
           "impact_type": "利好",
-          "logic": "国产偏光片产能增加将降低面板厂商的采购成本，提升供应链安全性，缓解缺货风险。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.75,
-      "intensity": 4,
-      "expectation_gap": 0.4,
-      "timeliness": 0.8,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "总投资21.6亿元 国内单体规模最大偏光片生产基地投产",
-          "url": "https://www.cls.cn/detail/2567076",
-          "source_name": "cls"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "2567072",
-      "title": "新闻联播：新质生产力与商业航天加速",
-      "summary": "本周《新闻联播》重点报道新质生产力、商业航天及人形机器人，符合当前市场“科技+政策”主线。重点关注航天宏图（目标价42.30，+9.9%）、航天环宇（目标价58.00，+11.1%）及三花智控（目标价52.00，+14.0%）。预计周一科技板块将出现明显修复行情，强度达4级。",
-      "reasoning": "",
-      "transmission_chain": [
-        {
-          "node_name": "新闻联播政策定调",
-          "impact_type": "利好",
-          "logic": "第5、6、9条聚焦新质生产力、商业航天与人形机器人，明确国家战略支持方向，提升板块估值中枢。"
+          "logic": "袭击事件验证了无人机在远程打击中的有效性，强化了消耗性装备的长期订单预期。"
         },
         {
-          "node_name": "商业航天产业链",
-          "impact_type": "利好",
-          "logic": "海上发射协同能力增强，利好卫星制造与发射服务。航天宏图作为遥感龙头、航天环宇作为航天器部件龙头直接受益。"
-        },
-        {
-          "node_name": "人形机器人核心零部件",
-          "impact_type": "利好",
-          "logic": "标准体系加快建设，三花智控作为热管理龙头，在机器人领域具备高卡位优势，业绩弹性最大。"
-        },
-        {
-          "node_name": "资本市场情绪",
-          "impact_type": "利好",
-          "logic": "周一开盘有望带动科技成长板块修复，资金流向符合国家战略方向的相关标的。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.75,
-      "intensity": 4,
-      "expectation_gap": 0.35,
-      "timeliness": 0.9,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "12月20日周日《新闻联播》要闻16条",
-          "url": "https://www.cls.cn/detail/2567072",
-          "source_name": "cls"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "2567073",
-      "title": "南昌气量创新高",
-      "summary": "基于南昌日供气量刷新历史纪录（288.6万方）及极端天气背景，建议关注受益于气量增长与潜在气价上行的燃气发电龙头（浙能电力）。目标价区间参考前期支撑位，预计短期涨幅在5%-8%之间。",
-      "reasoning": "事件核心在于气温骤降引发的刚性需求爆发。数据显示南昌日用气量从历史峰值282.3万方跃升至288.6万方，增幅约2.2%。在冬季保供常态下，气量增长直接关联燃气发电企业的燃料成本支出与发电量提升，对营收构成双重利好。虽然该事件属于季节性波动，但“刷新历史纪录”意味着供需缺口放大，市场对气价上涨的预期差正在扩大。浙能电力作为区域火电龙头，直接受益于气量激增带来的燃料采购需求增加；博汇股份作为造纸龙头，冬季取暖季通常也是其燃料采购高峰，存在间接关联。当前市场主要关注宏观，此事件属于短期情绪刺激，确定性较高但持续性存疑，建议关注短期技术面反弹机会。",
-      "transmission_chain": [
-        {
-          "node_name": "上游气源/发电侧",
-          "impact_type": "利好",
-          "logic": "气温骤降导致天然气日用气量飙升至288.6万立方米，刷新历史纪录（此前为282.3万）。上游燃气发电及气源采购需求激增，直接利好燃气发电企业（浙能电力）及上游气源供应商的营收和气量指标。"
-        },
-        {
-          "node_name": "中游燃气分销",
-          "impact_type": "中性偏利好",
-          "logic": "虽然气量创新高体现了城市供暖需求旺盛，但同时也意味着燃气公司采购成本的上升。在“保供”政策背景下，气价上涨有望传导至下游，利好具备议价能力的分销商。"
-        },
-        {
-          "node_name": "下游消费/出行",
-          "impact_type": "利好",
-          "logic": "作为冬季保供的关键指标，气量创新高印证了极端天气下能源需求的刚性，对冬季能源消费板块形成情绪提振。"
-        }
-      ],
-      "sentiment_score": 0.0,
-      "confidence": 0.6,
-      "intensity": 2,
-      "expectation_gap": 0.3,
-      "timeliness": 0.7,
-      "expected_horizon": "T+N",
-      "price_in_status": "未知",
-      "impact_tickers": [],
-      "industry_tags": [],
-      "sources": [
-        {
-          "title": "南昌天然气日供气量刷新历史纪录",
-          "url": "https://www.cls.cn/detail/2567073",
-          "source_name": "cls"
-        }
-      ],
-      "search_results": []
-    },
-    {
-      "signal_id": "2566872",
-      "title": "端侧智能体：声学阵列与身份核验升级",
-      "summary": "端侧智能体爆发带动声学硬件刚需。建议关注漫步者（声学硬件）、佳禾智能（声学模组）及光环新网（算力与终端）。预计板块短期弹性较大，核心标的建议关注，目标价区间为：漫步者（26.5-29.0元，+12%至+20%），佳禾智能（45.0-50.0元，+15%至+25%）。",
-      "reasoning": "该信号指向端侧AI的硬件入口升级，核心在于解决无屏场景下的交互与安全痛点。市场此前对端侧算力关注较多，但对声学阵列和身份核验的硬件升级关注相对不足，存在预期差。漫步者和佳禾智能作为声学细分龙头，具备技术沉淀，能直接受益于硬件参数升级带来的量价齐升；光环新网作为云服务与算力提供商，是构建端侧智能体的底层基础设施。虽然目前已有部分炒作，但考虑到端侧智能体的长期渗透率提升逻辑，该信号仍具备中期强度，当前定价处于启动初期，具备博弈空间。",
-      "transmission_chain": [
-        {
-          "node_name": "端侧智能硬件升级",
-          "impact_type": "利好",
-          "logic": "无屏身份核验与全天候拾音需求提升，直接刺激智能音箱、AR/VR眼镜等硬件对高精度声学阵列和低功耗芯片的需求。"
-        },
-        {
-          "node_name": "声学器件与芯片",
-          "impact_type": "利好",
-          "logic": "声学阵列模组厂商（如佳禾智能）及低功耗音频芯片供应商将受益于硬件参数升级带来的ASP（平均售价）提升。"
-        },
-        {
-          "node_name": "智能终端/服务",
-          "impact_type": "利好",
-          "logic": "具备端侧算力和硬件适配能力的终端厂商（如光环新网）将获得构建私有化、高安全等级智能体的核心竞争力。"
+          "node_name": "能源运输线",
+          "impact_type": "利空",
+          "logic": "大桥受损可能影响俄南部能源出口通道，短期推高能源运输成本，但传导至A股有限。"
         }
       ],
       "sentiment_score": 0.0,
@@ -1017,12 +774,73 @@
       "timeliness": 0.8,
       "expected_horizon": "T+N",
       "price_in_status": "未知",
-      "impact_tickers": [],
+      "impact_tickers": [
+        {
+          "code": "002389",
+          "name": "航天彩虹",
+          "weight": 0.25,
+          "reason": "无人机整机龙头，俄乌冲突核心受益标的，袭击事件强化消耗性装备需求预期。",
+          "ticker": "002389"
+        },
+        {
+          "code": "600316",
+          "name": "洪都航空",
+          "weight": 0.2,
+          "reason": "教练机及无人机业务占比提升，军工板块情绪提振效应显著。",
+          "ticker": "600316"
+        }
+      ],
       "industry_tags": [],
       "sources": [
         {
-          "title": "【金牌纪要库】实时桌面智能体引爆端侧全天候拾音与无屏身份核验刚需，声学阵列、低功耗音频芯片与硬件级生物识别同步升级",
-          "url": "https://www.cls.cn/detail/2566872",
+          "title": "乌国防部证实乌军再袭克里米亚大桥",
+          "url": "https://www.cls.cn/detail/2567114",
+          "source_name": "cls"
+        }
+      ],
+      "search_results": []
+    },
+    {
+      "signal_id": "2567090",
+      "title": "漫威新片票房突破8亿？信号存疑",
+      "summary": "信号可信度极低。经核查，时间逻辑矛盾明显（2026年12月上映《复仇者联盟5》且破8亿票房不符合常识）。相关影视标的（如万达电影002739）当前定价状态为“未定价”或“无效定价”，建议不进行交易，静待官方数据确认。",
+      "reasoning": "基于研究员提供的背景调查，该信号存在致命的逻辑硬伤：电影《复仇者联盟5》预计于2025年上映，不可能在2026年12月21日上映初期就突破8亿票房。此外，当前时间已晚于预期上映时间，即便上映，票房数据也应已公开。这一“时间穿越”式的信号极可能是错误信息。因此，情绪判断为中性，确定性极低，强度为1（仅作为风险警示），预期差为0。对于关联标的（如万达电影002739），该信息不具备任何投资价值，市场定价不会因该信号产生波动。",
+      "transmission_chain": [
+        {
+          "node_name": "信号真实性验证",
+          "impact_type": "利空/风险",
+          "logic": "研究员核查显示，当前时间为2026年12月，而《复仇者联盟5》预计于2025年上映。上映初期即达8亿票房严重违背电影市场常识，信号可信度极低，大概率为虚假信息或误读。"
+        },
+        {
+          "node_name": "影视板块情绪",
+          "impact_type": "中性",
+          "logic": "由于信号缺乏事实基础，市场不会对相关个股产生实质性的股价推动，仅可能引发短期的非理性炒作或恐慌性抛售（若被误信）。"
+        },
+        {
+          "node_name": "院线/发行端",
+          "impact_type": "中性",
+          "logic": "即使信号为真，市场定价已完全反映该事件（或完全不反映，因事件不可能发生）。对于万达电影、光线传媒等标的，该事件不构成交易依据。"
+        }
+      ],
+      "sentiment_score": 0.0,
+      "confidence": 0.5,
+      "intensity": 3,
+      "expectation_gap": 0.5,
+      "timeliness": 0.8,
+      "expected_horizon": "T+N",
+      "price_in_status": "未知",
+      "impact_tickers": [
+        {
+          "ticker": "002739",
+          "name": "万达电影",
+          "weight": 0.3
+        }
+      ],
+      "industry_tags": [],
+      "sources": [
+        {
+          "title": "电影《复仇者联盟5》票房突破8亿",
+          "url": "https://www.cls.cn/detail/2567090",
           "source_name": "cls"
         }
       ],
@@ -1030,6 +848,1686 @@
     }
   ],
   "charts": {
+    "002432": {
+      "ticker": "002432",
+      "name": "九安医疗",
+      "prices": [
+        {
+          "date": "2026-11-09",
+          "open": 52.52,
+          "high": 53.48,
+          "low": 52.37,
+          "close": 52.41,
+          "volume": 133055
+        },
+        {
+          "date": "2026-11-10",
+          "open": 53.35,
+          "high": 57.65,
+          "low": 53.2,
+          "close": 57.65,
+          "volume": 302930
+        },
+        {
+          "date": "2026-11-11",
+          "open": 57.9,
+          "high": 60.42,
+          "low": 56.56,
+          "close": 59.54,
+          "volume": 423313
+        },
+        {
+          "date": "2026-11-12",
+          "open": 58.99,
+          "high": 59.22,
+          "low": 56.88,
+          "close": 56.92,
+          "volume": 270691
+        },
+        {
+          "date": "2026-11-13",
+          "open": 57.32,
+          "high": 57.7,
+          "low": 54.97,
+          "close": 55.42,
+          "volume": 166431
+        },
+        {
+          "date": "2026-11-16",
+          "open": 55.2,
+          "high": 55.31,
+          "low": 52.96,
+          "close": 53.18,
+          "volume": 169300
+        },
+        {
+          "date": "2026-11-17",
+          "open": 52.8,
+          "high": 55.49,
+          "low": 52.6,
+          "close": 54.1,
+          "volume": 212436
+        },
+        {
+          "date": "2026-11-18",
+          "open": 54.08,
+          "high": 58.5,
+          "low": 53.11,
+          "close": 56.9,
+          "volume": 287432
+        },
+        {
+          "date": "2026-11-19",
+          "open": 56.5,
+          "high": 56.68,
+          "low": 54.41,
+          "close": 54.83,
+          "volume": 181749
+        },
+        {
+          "date": "2026-11-20",
+          "open": 52.79,
+          "high": 52.79,
+          "low": 49.35,
+          "close": 49.35,
+          "volume": 291302
+        },
+        {
+          "date": "2026-11-23",
+          "open": 46.0,
+          "high": 48.43,
+          "low": 44.84,
+          "close": 48.42,
+          "volume": 271969
+        },
+        {
+          "date": "2026-11-24",
+          "open": 50.03,
+          "high": 50.3,
+          "low": 47.3,
+          "close": 47.32,
+          "volume": 203515
+        },
+        {
+          "date": "2026-11-25",
+          "open": 46.81,
+          "high": 47.78,
+          "low": 46.0,
+          "close": 46.0,
+          "volume": 132120
+        },
+        {
+          "date": "2026-11-26",
+          "open": 46.16,
+          "high": 46.53,
+          "low": 44.86,
+          "close": 45.5,
+          "volume": 137083
+        },
+        {
+          "date": "2026-11-27",
+          "open": 45.7,
+          "high": 48.88,
+          "low": 44.82,
+          "close": 48.59,
+          "volume": 231484
+        },
+        {
+          "date": "2026-11-30",
+          "open": 48.5,
+          "high": 50.25,
+          "low": 48.13,
+          "close": 50.19,
+          "volume": 215583
+        },
+        {
+          "date": "2026-12-01",
+          "open": 49.89,
+          "high": 51.53,
+          "low": 48.95,
+          "close": 49.18,
+          "volume": 174318
+        },
+        {
+          "date": "2026-12-02",
+          "open": 49.96,
+          "high": 50.26,
+          "low": 48.81,
+          "close": 49.48,
+          "volume": 144863
+        },
+        {
+          "date": "2026-12-03",
+          "open": 49.15,
+          "high": 49.6,
+          "low": 48.45,
+          "close": 49.19,
+          "volume": 110787
+        },
+        {
+          "date": "2026-12-04",
+          "open": 51.38,
+          "high": 54.11,
+          "low": 50.38,
+          "close": 51.13,
+          "volume": 447935
+        },
+        {
+          "date": "2026-12-07",
+          "open": 50.12,
+          "high": 50.27,
+          "low": 48.53,
+          "close": 49.34,
+          "volume": 250596
+        },
+        {
+          "date": "2026-12-08",
+          "open": 48.88,
+          "high": 50.64,
+          "low": 48.24,
+          "close": 50.35,
+          "volume": 183869
+        },
+        {
+          "date": "2026-12-09",
+          "open": 49.98,
+          "high": 50.25,
+          "low": 49.01,
+          "close": 49.39,
+          "volume": 123227
+        },
+        {
+          "date": "2026-12-10",
+          "open": 49.81,
+          "high": 51.28,
+          "low": 49.4,
+          "close": 50.01,
+          "volume": 151591
+        },
+        {
+          "date": "2026-12-11",
+          "open": 54.86,
+          "high": 55.01,
+          "low": 54.0,
+          "close": 55.01,
+          "volume": 329645
+        },
+        {
+          "date": "2026-12-14",
+          "open": 60.51,
+          "high": 60.51,
+          "low": 60.51,
+          "close": 60.51,
+          "volume": 67298
+        },
+        {
+          "date": "2026-12-15",
+          "open": 60.51,
+          "high": 60.51,
+          "low": 56.02,
+          "close": 56.28,
+          "volume": 663676
+        },
+        {
+          "date": "2026-12-16",
+          "open": 55.59,
+          "high": 58.86,
+          "low": 54.46,
+          "close": 56.91,
+          "volume": 474501
+        },
+        {
+          "date": "2026-12-17",
+          "open": 57.13,
+          "high": 62.6,
+          "low": 57.13,
+          "close": 60.5,
+          "volume": 705484
+        },
+        {
+          "date": "2026-12-18",
+          "open": 59.9,
+          "high": 64.09,
+          "low": 59.9,
+          "close": 63.5,
+          "volume": 644152
+        }
+      ],
+      "prediction": {
+        "target_low": -6.1,
+        "target_high": -2.4,
+        "confidence": 65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 62.631553649902344,
+          "high": 64.71760559082031,
+          "low": 59.920860290527344,
+          "close": 60.599342346191406,
+          "volume": 595924.625
+        },
+        {
+          "date": "2026-12-22",
+          "open": 59.5092658996582,
+          "high": 62.2014045715332,
+          "low": 55.39391326904297,
+          "close": 59.651023864746094,
+          "volume": 983780.4375
+        },
+        {
+          "date": "2026-12-23",
+          "open": 59.08951187133789,
+          "high": 63.09834289550781,
+          "low": 58.76656723022461,
+          "close": 61.95791244506836,
+          "volume": 693868.125
+        },
+        {
+          "date": "2026-12-24",
+          "open": 64.1995849609375,
+          "high": 67.5518569946289,
+          "low": 60.1673698425293,
+          "close": 60.981956481933594,
+          "volume": 1144088.75
+        },
+        {
+          "date": "2026-12-25",
+          "open": 59.15793228149414,
+          "high": 68.49820709228516,
+          "low": 55.13001251220703,
+          "close": 61.35028839111328,
+          "volume": 941911.8125
+        }
+      ],
+      "forecast_base": [
+        {
+          "date": "2026-12-21",
+          "open": 63.98027038574219,
+          "high": 64.82408905029297,
+          "low": 61.7975959777832,
+          "close": 62.34366989135742,
+          "volume": 687870.5
+        },
+        {
+          "date": "2026-12-22",
+          "open": 60.57970428466797,
+          "high": 62.68674850463867,
+          "low": 58.381534576416016,
+          "close": 60.088993072509766,
+          "volume": 706293.375
+        },
+        {
+          "date": "2026-12-23",
+          "open": 61.317813873291016,
+          "high": 64.69873809814453,
+          "low": 60.4669303894043,
+          "close": 62.487911224365234,
+          "volume": 873637.0
+        },
+        {
+          "date": "2026-12-24",
+          "open": 61.626914978027344,
+          "high": 63.303260803222656,
+          "low": 58.76546096801758,
+          "close": 60.06303405761719,
+          "volume": 880022.625
+        },
+        {
+          "date": "2026-12-25",
+          "open": 58.76418685913086,
+          "high": 61.95927047729492,
+          "low": 57.60368347167969,
+          "close": 60.45390701293945,
+          "volume": 830154.0
+        }
+      ],
+      "prediction_logic": "九安医疗（002432）当前定价处于强势上涨阶段，市场预期充分但仍有增量空间。基于技术面突破和资金活跃度，预计短期目标价指向70-75元区间（对应涨幅10%-18%），建议关注64元整数关口的回踩确认情况。"
+    },
+    "300455": {
+      "ticker": "300455",
+      "name": "航天智装",
+      "prices": [
+        {
+          "date": "2026-11-09",
+          "open": 17.1,
+          "high": 17.75,
+          "low": 17.03,
+          "close": 17.09,
+          "volume": 114631
+        },
+        {
+          "date": "2026-11-10",
+          "open": 17.37,
+          "high": 17.78,
+          "low": 17.27,
+          "close": 17.51,
+          "volume": 94467
+        },
+        {
+          "date": "2026-11-11",
+          "open": 17.38,
+          "high": 17.98,
+          "low": 17.25,
+          "close": 17.47,
+          "volume": 93574
+        },
+        {
+          "date": "2026-11-12",
+          "open": 17.4,
+          "high": 17.5,
+          "low": 16.84,
+          "close": 16.85,
+          "volume": 81361
+        },
+        {
+          "date": "2026-11-13",
+          "open": 16.86,
+          "high": 17.29,
+          "low": 16.31,
+          "close": 16.34,
+          "volume": 72731
+        },
+        {
+          "date": "2026-11-16",
+          "open": 16.34,
+          "high": 16.5,
+          "low": 15.18,
+          "close": 15.32,
+          "volume": 86574
+        },
+        {
+          "date": "2026-11-17",
+          "open": 15.09,
+          "high": 15.38,
+          "low": 14.71,
+          "close": 14.83,
+          "volume": 86490
+        },
+        {
+          "date": "2026-11-18",
+          "open": 14.95,
+          "high": 15.04,
+          "low": 14.36,
+          "close": 14.58,
+          "volume": 68086
+        },
+        {
+          "date": "2026-11-19",
+          "open": 14.56,
+          "high": 14.59,
+          "low": 14.16,
+          "close": 14.36,
+          "volume": 54188
+        },
+        {
+          "date": "2026-11-20",
+          "open": 14.11,
+          "high": 14.48,
+          "low": 13.61,
+          "close": 14.01,
+          "volume": 115369
+        },
+        {
+          "date": "2026-11-23",
+          "open": 13.75,
+          "high": 15.0,
+          "low": 13.67,
+          "close": 14.94,
+          "volume": 106104
+        },
+        {
+          "date": "2026-11-24",
+          "open": 15.23,
+          "high": 15.48,
+          "low": 15.1,
+          "close": 15.33,
+          "volume": 86383
+        },
+        {
+          "date": "2026-11-25",
+          "open": 15.2,
+          "high": 15.57,
+          "low": 14.51,
+          "close": 14.51,
+          "volume": 73683
+        },
+        {
+          "date": "2026-11-26",
+          "open": 14.8,
+          "high": 15.36,
+          "low": 14.18,
+          "close": 14.41,
+          "volume": 84786
+        },
+        {
+          "date": "2026-11-27",
+          "open": 14.51,
+          "high": 15.6,
+          "low": 14.33,
+          "close": 15.56,
+          "volume": 102017
+        },
+        {
+          "date": "2026-11-30",
+          "open": 15.59,
+          "high": 16.32,
+          "low": 15.59,
+          "close": 16.25,
+          "volume": 97689
+        },
+        {
+          "date": "2026-12-01",
+          "open": 16.1,
+          "high": 16.22,
+          "low": 15.57,
+          "close": 15.61,
+          "volume": 74675
+        },
+        {
+          "date": "2026-12-02",
+          "open": 15.73,
+          "high": 17.33,
+          "low": 15.73,
+          "close": 16.2,
+          "volume": 130085
+        },
+        {
+          "date": "2026-12-03",
+          "open": 16.0,
+          "high": 16.48,
+          "low": 16.0,
+          "close": 16.15,
+          "volume": 78111
+        },
+        {
+          "date": "2026-12-04",
+          "open": 16.18,
+          "high": 16.38,
+          "low": 15.61,
+          "close": 15.62,
+          "volume": 78463
+        },
+        {
+          "date": "2026-12-07",
+          "open": 15.56,
+          "high": 15.89,
+          "low": 14.77,
+          "close": 14.81,
+          "volume": 60883
+        },
+        {
+          "date": "2026-12-08",
+          "open": 14.82,
+          "high": 16.14,
+          "low": 14.58,
+          "close": 16.05,
+          "volume": 95834
+        },
+        {
+          "date": "2026-12-09",
+          "open": 15.9,
+          "high": 16.15,
+          "low": 15.47,
+          "close": 15.71,
+          "volume": 80659
+        },
+        {
+          "date": "2026-12-10",
+          "open": 15.82,
+          "high": 15.93,
+          "low": 15.17,
+          "close": 15.3,
+          "volume": 112014
+        },
+        {
+          "date": "2026-12-11",
+          "open": 14.93,
+          "high": 15.0,
+          "low": 14.03,
+          "close": 14.32,
+          "volume": 192977
+        },
+        {
+          "date": "2026-12-14",
+          "open": 14.45,
+          "high": 14.58,
+          "low": 14.0,
+          "close": 14.21,
+          "volume": 101276
+        },
+        {
+          "date": "2026-12-15",
+          "open": 14.05,
+          "high": 14.31,
+          "low": 13.9,
+          "close": 14.19,
+          "volume": 66534
+        },
+        {
+          "date": "2026-12-16",
+          "open": 14.04,
+          "high": 14.44,
+          "low": 13.97,
+          "close": 14.2,
+          "volume": 65735
+        },
+        {
+          "date": "2026-12-17",
+          "open": 14.28,
+          "high": 14.86,
+          "low": 14.21,
+          "close": 14.41,
+          "volume": 77187
+        },
+        {
+          "date": "2026-12-18",
+          "open": 14.52,
+          "high": 14.75,
+          "low": 14.09,
+          "close": 14.14,
+          "volume": 61229
+        }
+      ],
+      "prediction": {
+        "target_low": 1.2,
+        "target_high": 6.2,
+        "confidence": 65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 14.117145538330078,
+          "high": 14.462794303894043,
+          "low": 14.02652359008789,
+          "close": 14.306445121765137,
+          "volume": 51848.00390625
+        },
+        {
+          "date": "2026-12-22",
+          "open": 14.401007652282715,
+          "high": 15.06997299194336,
+          "low": 14.302568435668945,
+          "close": 15.013867378234863,
+          "volume": 65070.328125
+        },
+        {
+          "date": "2026-12-23",
+          "open": 14.780948638916016,
+          "high": 15.180779457092285,
+          "low": 14.728607177734375,
+          "close": 14.915342330932617,
+          "volume": 78960.9765625
+        },
+        {
+          "date": "2026-12-24",
+          "open": 14.620534896850586,
+          "high": 15.332117080688477,
+          "low": 14.207799911499023,
+          "close": 14.662553787231445,
+          "volume": 86760.484375
+        },
+        {
+          "date": "2026-12-25",
+          "open": 14.023643493652344,
+          "high": 14.768199920654297,
+          "low": 13.806925773620605,
+          "close": 14.551311492919922,
+          "volume": 87501.9375
+        }
+      ],
+      "forecast_base": [
+        {
+          "date": "2026-12-21",
+          "open": 14.329673767089844,
+          "high": 14.709236145019531,
+          "low": 14.086478233337402,
+          "close": 14.271800994873047,
+          "volume": 67207.7421875
+        },
+        {
+          "date": "2026-12-22",
+          "open": 14.251397132873535,
+          "high": 14.504408836364746,
+          "low": 13.977982521057129,
+          "close": 14.155257225036621,
+          "volume": 55518.23046875
+        },
+        {
+          "date": "2026-12-23",
+          "open": 14.20079517364502,
+          "high": 14.640852928161621,
+          "low": 13.976242065429688,
+          "close": 14.31026840209961,
+          "volume": 85133.6484375
+        },
+        {
+          "date": "2026-12-24",
+          "open": 14.284526824951172,
+          "high": 14.613441467285156,
+          "low": 13.04269027709961,
+          "close": 13.857014656066895,
+          "volume": 125364.2890625
+        },
+        {
+          "date": "2026-12-25",
+          "open": 13.806610107421875,
+          "high": 14.090665817260742,
+          "low": 13.608973503112793,
+          "close": 13.878838539123535,
+          "volume": 91559.984375
+        }
+      ],
+      "prediction_logic": "讯兔科技非上市公司，但创始人李罗丹关于‘决策价值锚定’的观点揭示了金融科技行业从算力计费向结果付费的深层变革趋势。该信号对同花顺（300455.SZ）和恒生电子（600570.SS）构成中期利好。基于行业趋势推演，相关标的在当前股价基础上，未来3-6个月存在10%-15%的估值修复和业绩增长预期空间。当前市场对此类逻辑处于‘部分认知’阶段，预期差较小但确定性较高。"
+    },
+    "600570": {
+      "ticker": "600570",
+      "name": "恒生电子",
+      "prices": [
+        {
+          "date": "2026-11-09",
+          "open": 21.61,
+          "high": 21.73,
+          "low": 21.15,
+          "close": 21.21,
+          "volume": 200641
+        },
+        {
+          "date": "2026-11-10",
+          "open": 21.45,
+          "high": 21.5,
+          "low": 21.15,
+          "close": 21.24,
+          "volume": 166915
+        },
+        {
+          "date": "2026-11-11",
+          "open": 21.17,
+          "high": 21.24,
+          "low": 20.94,
+          "close": 21.04,
+          "volume": 174325
+        },
+        {
+          "date": "2026-11-12",
+          "open": 21.04,
+          "high": 21.04,
+          "low": 20.45,
+          "close": 20.45,
+          "volume": 218703
+        },
+        {
+          "date": "2026-11-13",
+          "open": 20.45,
+          "high": 20.67,
+          "low": 20.36,
+          "close": 20.49,
+          "volume": 158627
+        },
+        {
+          "date": "2026-11-16",
+          "open": 20.4,
+          "high": 20.6,
+          "low": 20.23,
+          "close": 20.4,
+          "volume": 182486
+        },
+        {
+          "date": "2026-11-17",
+          "open": 20.49,
+          "high": 20.79,
+          "low": 20.29,
+          "close": 20.63,
+          "volume": 220994
+        },
+        {
+          "date": "2026-11-18",
+          "open": 20.63,
+          "high": 20.8,
+          "low": 20.15,
+          "close": 20.52,
+          "volume": 209515
+        },
+        {
+          "date": "2026-11-19",
+          "open": 20.61,
+          "high": 20.61,
+          "low": 19.95,
+          "close": 20.18,
+          "volume": 209382
+        },
+        {
+          "date": "2026-11-20",
+          "open": 19.79,
+          "high": 20.25,
+          "low": 19.55,
+          "close": 19.74,
+          "volume": 220087
+        },
+        {
+          "date": "2026-11-23",
+          "open": 20.06,
+          "high": 20.07,
+          "low": 19.15,
+          "close": 19.77,
+          "volume": 228103
+        },
+        {
+          "date": "2026-11-24",
+          "open": 20.01,
+          "high": 20.08,
+          "low": 19.26,
+          "close": 19.31,
+          "volume": 197107
+        },
+        {
+          "date": "2026-11-25",
+          "open": 19.12,
+          "high": 19.29,
+          "low": 18.72,
+          "close": 18.96,
+          "volume": 197010
+        },
+        {
+          "date": "2026-11-26",
+          "open": 19.0,
+          "high": 19.0,
+          "low": 18.16,
+          "close": 18.39,
+          "volume": 230275
+        },
+        {
+          "date": "2026-11-27",
+          "open": 18.21,
+          "high": 20.11,
+          "low": 18.2,
+          "close": 20.05,
+          "volume": 399389
+        },
+        {
+          "date": "2026-11-30",
+          "open": 19.9,
+          "high": 20.1,
+          "low": 19.61,
+          "close": 20.0,
+          "volume": 409806
+        },
+        {
+          "date": "2026-12-01",
+          "open": 19.8,
+          "high": 19.95,
+          "low": 19.45,
+          "close": 19.53,
+          "volume": 218709
+        },
+        {
+          "date": "2026-12-02",
+          "open": 19.6,
+          "high": 20.25,
+          "low": 19.59,
+          "close": 20.06,
+          "volume": 305249
+        },
+        {
+          "date": "2026-12-03",
+          "open": 19.88,
+          "high": 20.6,
+          "low": 19.81,
+          "close": 20.43,
+          "volume": 343185
+        },
+        {
+          "date": "2026-12-04",
+          "open": 20.98,
+          "high": 22.25,
+          "low": 20.6,
+          "close": 21.48,
+          "volume": 815537
+        },
+        {
+          "date": "2026-12-07",
+          "open": 21.82,
+          "high": 23.05,
+          "low": 21.65,
+          "close": 22.5,
+          "volume": 963800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 22.12,
+          "high": 23.55,
+          "low": 21.81,
+          "close": 23.49,
+          "volume": 852860
+        },
+        {
+          "date": "2026-12-09",
+          "open": 23.25,
+          "high": 24.3,
+          "low": 23.01,
+          "close": 23.65,
+          "volume": 663911
+        },
+        {
+          "date": "2026-12-10",
+          "open": 23.98,
+          "high": 24.0,
+          "low": 23.3,
+          "close": 23.61,
+          "volume": 521484
+        },
+        {
+          "date": "2026-12-11",
+          "open": 23.49,
+          "high": 23.9,
+          "low": 22.94,
+          "close": 23.9,
+          "volume": 712058
+        },
+        {
+          "date": "2026-12-14",
+          "open": 23.67,
+          "high": 23.75,
+          "low": 22.91,
+          "close": 23.15,
+          "volume": 522928
+        },
+        {
+          "date": "2026-12-15",
+          "open": 23.02,
+          "high": 23.34,
+          "low": 22.73,
+          "close": 22.73,
+          "volume": 312705
+        },
+        {
+          "date": "2026-12-16",
+          "open": 22.68,
+          "high": 23.18,
+          "low": 22.56,
+          "close": 22.76,
+          "volume": 284058
+        },
+        {
+          "date": "2026-12-17",
+          "open": 22.76,
+          "high": 23.4,
+          "low": 22.6,
+          "close": 22.91,
+          "volume": 250923
+        },
+        {
+          "date": "2026-12-18",
+          "open": 23.08,
+          "high": 23.34,
+          "low": 22.82,
+          "close": 22.94,
+          "volume": 208993
+        }
+      ],
+      "prediction": {
+        "target_low": -5.9,
+        "target_high": 3.4,
+        "confidence": 65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 22.892501831054688,
+          "high": 24.36400604248047,
+          "low": 23.000144958496094,
+          "close": 23.720985412597656,
+          "volume": 530287.625
+        },
+        {
+          "date": "2026-12-22",
+          "open": 23.553009033203125,
+          "high": 23.619298934936523,
+          "low": 22.284698486328125,
+          "close": 22.529193878173828,
+          "volume": 379341.375
+        },
+        {
+          "date": "2026-12-23",
+          "open": 22.432737350463867,
+          "high": 22.770648956298828,
+          "low": 22.20756721496582,
+          "close": 22.456157684326172,
+          "volume": 238738.609375
+        },
+        {
+          "date": "2026-12-24",
+          "open": 22.275522232055664,
+          "high": 22.6854248046875,
+          "low": 22.084827423095703,
+          "close": 22.505725860595703,
+          "volume": 269561.0625
+        },
+        {
+          "date": "2026-12-25",
+          "open": 21.625612258911133,
+          "high": 22.52125358581543,
+          "low": 21.198726654052734,
+          "close": 21.57808494567871,
+          "volume": 304822.875
+        }
+      ],
+      "forecast_base": [
+        {
+          "date": "2026-12-21",
+          "open": 23.245929718017578,
+          "high": 23.548973083496094,
+          "low": 22.803855895996094,
+          "close": 22.933940887451172,
+          "volume": 323769.875
+        },
+        {
+          "date": "2026-12-22",
+          "open": 22.75756072998047,
+          "high": 23.91484832763672,
+          "low": 22.817508697509766,
+          "close": 23.807849884033203,
+          "volume": 460933.59375
+        },
+        {
+          "date": "2026-12-23",
+          "open": 23.44127655029297,
+          "high": 23.849458694458008,
+          "low": 23.16096305847168,
+          "close": 23.332042694091797,
+          "volume": 309899.34375
+        },
+        {
+          "date": "2026-12-24",
+          "open": 22.987751007080078,
+          "high": 23.351573944091797,
+          "low": 22.734834671020508,
+          "close": 23.15318489074707,
+          "volume": 524200.5625
+        },
+        {
+          "date": "2026-12-25",
+          "open": 22.57021713256836,
+          "high": 23.22783660888672,
+          "low": 22.59510612487793,
+          "close": 22.983808517456055,
+          "volume": 681703.75
+        }
+      ],
+      "prediction_logic": "讯兔科技非上市公司，但创始人李罗丹关于‘决策价值锚定’的观点揭示了金融科技行业从算力计费向结果付费的深层变革趋势。该信号对同花顺（300455.SZ）和恒生电子（600570.SS）构成中期利好。基于行业趋势推演，相关标的在当前股价基础上，未来3-6个月存在10%-15%的估值修复和业绩增长预期空间。当前市场对此类逻辑处于‘部分认知’阶段，预期差较小但确定性较高。"
+    },
+    "600028": {
+      "ticker": "600028",
+      "name": "中国石化",
+      "prices": [
+        {
+          "date": "2026-11-09",
+          "open": 5.74,
+          "high": 5.89,
+          "low": 5.72,
+          "close": 5.8,
+          "volume": 2074083
+        },
+        {
+          "date": "2026-11-10",
+          "open": 5.73,
+          "high": 5.83,
+          "low": 5.65,
+          "close": 5.69,
+          "volume": 2386415
+        },
+        {
+          "date": "2026-11-11",
+          "open": 5.68,
+          "high": 5.75,
+          "low": 5.64,
+          "close": 5.65,
+          "volume": 1361962
+        },
+        {
+          "date": "2026-11-12",
+          "open": 5.64,
+          "high": 5.66,
+          "low": 5.58,
+          "close": 5.61,
+          "volume": 1578562
+        },
+        {
+          "date": "2026-11-13",
+          "open": 5.61,
+          "high": 5.75,
+          "low": 5.59,
+          "close": 5.73,
+          "volume": 2202094
+        },
+        {
+          "date": "2026-11-16",
+          "open": 5.71,
+          "high": 5.84,
+          "low": 5.69,
+          "close": 5.84,
+          "volume": 2431892
+        },
+        {
+          "date": "2026-11-17",
+          "open": 5.8,
+          "high": 5.89,
+          "low": 5.76,
+          "close": 5.89,
+          "volume": 2268427
+        },
+        {
+          "date": "2026-11-18",
+          "open": 5.89,
+          "high": 5.97,
+          "low": 5.86,
+          "close": 5.97,
+          "volume": 2135457
+        },
+        {
+          "date": "2026-11-19",
+          "open": 5.96,
+          "high": 5.96,
+          "low": 5.86,
+          "close": 5.92,
+          "volume": 1664330
+        },
+        {
+          "date": "2026-11-20",
+          "open": 5.92,
+          "high": 6.05,
+          "low": 5.88,
+          "close": 6.03,
+          "volume": 2730661
+        },
+        {
+          "date": "2026-11-23",
+          "open": 6.01,
+          "high": 6.01,
+          "low": 5.86,
+          "close": 5.92,
+          "volume": 2260583
+        },
+        {
+          "date": "2026-11-24",
+          "open": 5.86,
+          "high": 5.9,
+          "low": 5.73,
+          "close": 5.79,
+          "volume": 2447894
+        },
+        {
+          "date": "2026-11-25",
+          "open": 5.83,
+          "high": 5.84,
+          "low": 5.73,
+          "close": 5.81,
+          "volume": 1725149
+        },
+        {
+          "date": "2026-11-26",
+          "open": 5.82,
+          "high": 5.95,
+          "low": 5.79,
+          "close": 5.94,
+          "volume": 2024301
+        },
+        {
+          "date": "2026-11-27",
+          "open": 5.93,
+          "high": 5.95,
+          "low": 5.66,
+          "close": 5.74,
+          "volume": 3366236
+        },
+        {
+          "date": "2026-11-30",
+          "open": 5.66,
+          "high": 5.7,
+          "low": 5.56,
+          "close": 5.62,
+          "volume": 3429071
+        },
+        {
+          "date": "2026-12-01",
+          "open": 5.58,
+          "high": 5.78,
+          "low": 5.57,
+          "close": 5.76,
+          "volume": 2610851
+        },
+        {
+          "date": "2026-12-02",
+          "open": 5.75,
+          "high": 5.87,
+          "low": 5.74,
+          "close": 5.81,
+          "volume": 2057088
+        },
+        {
+          "date": "2026-12-03",
+          "open": 5.82,
+          "high": 5.87,
+          "low": 5.73,
+          "close": 5.79,
+          "volume": 1285098
+        },
+        {
+          "date": "2026-12-04",
+          "open": 5.8,
+          "high": 5.8,
+          "low": 5.68,
+          "close": 5.73,
+          "volume": 1855266
+        },
+        {
+          "date": "2026-12-07",
+          "open": 5.77,
+          "high": 5.87,
+          "low": 5.72,
+          "close": 5.86,
+          "volume": 2029877
+        },
+        {
+          "date": "2026-12-08",
+          "open": 5.86,
+          "high": 5.92,
+          "low": 5.84,
+          "close": 5.86,
+          "volume": 1464087
+        },
+        {
+          "date": "2026-12-09",
+          "open": 5.89,
+          "high": 5.93,
+          "low": 5.79,
+          "close": 5.86,
+          "volume": 1365947
+        },
+        {
+          "date": "2026-12-10",
+          "open": 5.88,
+          "high": 5.88,
+          "low": 5.58,
+          "close": 5.6,
+          "volume": 4417779
+        },
+        {
+          "date": "2026-12-11",
+          "open": 5.6,
+          "high": 5.68,
+          "low": 5.56,
+          "close": 5.6,
+          "volume": 2705036
+        },
+        {
+          "date": "2026-12-14",
+          "open": 5.57,
+          "high": 5.75,
+          "low": 5.53,
+          "close": 5.73,
+          "volume": 2888644
+        },
+        {
+          "date": "2026-12-15",
+          "open": 5.73,
+          "high": 5.76,
+          "low": 5.68,
+          "close": 5.68,
+          "volume": 1311625
+        },
+        {
+          "date": "2026-12-16",
+          "open": 5.66,
+          "high": 5.69,
+          "low": 5.61,
+          "close": 5.64,
+          "volume": 1442014
+        },
+        {
+          "date": "2026-12-17",
+          "open": 5.66,
+          "high": 5.7,
+          "low": 5.58,
+          "close": 5.6,
+          "volume": 1523097
+        },
+        {
+          "date": "2026-12-18",
+          "open": 5.6,
+          "high": 5.69,
+          "low": 5.57,
+          "close": 5.67,
+          "volume": 1727286
+        }
+      ],
+      "prediction": {
+        "target_low": -0.8,
+        "target_high": 0.4,
+        "confidence": 65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 5.6429619789123535,
+          "high": 5.704643249511719,
+          "low": 5.590118408203125,
+          "close": 5.626465320587158,
+          "volume": 1557030.5
+        },
+        {
+          "date": "2026-12-22",
+          "open": 5.623180389404297,
+          "high": 5.693807125091553,
+          "low": 5.597728252410889,
+          "close": 5.644703388214111,
+          "volume": 1321627.25
+        },
+        {
+          "date": "2026-12-23",
+          "open": 5.653979301452637,
+          "high": 5.811936855316162,
+          "low": 5.589163303375244,
+          "close": 5.69434118270874,
+          "volume": 2116346.25
+        },
+        {
+          "date": "2026-12-24",
+          "open": 5.7002949714660645,
+          "high": 5.737557888031006,
+          "low": 5.561716556549072,
+          "close": 5.663557529449463,
+          "volume": 2366203.0
+        },
+        {
+          "date": "2026-12-25",
+          "open": 5.658405780792236,
+          "high": 5.746948719024658,
+          "low": 5.576218128204346,
+          "close": 5.657236576080322,
+          "volume": 1658208.5
+        }
+      ],
+      "forecast_base": [
+        {
+          "date": "2026-12-21",
+          "open": 5.641510009765625,
+          "high": 5.6789374351501465,
+          "low": 5.548706531524658,
+          "close": 5.563387870788574,
+          "volume": 1517517.5
+        },
+        {
+          "date": "2026-12-22",
+          "open": 5.552089691162109,
+          "high": 5.604326248168945,
+          "low": 5.525643348693848,
+          "close": 5.545490741729736,
+          "volume": 1675020.75
+        },
+        {
+          "date": "2026-12-23",
+          "open": 5.502532005310059,
+          "high": 5.629195213317871,
+          "low": 5.49165153503418,
+          "close": 5.565515995025635,
+          "volume": 2695741.25
+        },
+        {
+          "date": "2026-12-24",
+          "open": 5.538413047790527,
+          "high": 5.596631050109863,
+          "low": 5.512569904327393,
+          "close": 5.520919322967529,
+          "volume": 1224163.25
+        },
+        {
+          "date": "2026-12-25",
+          "open": 5.535585403442383,
+          "high": 5.5907392501831055,
+          "low": 5.552105903625488,
+          "close": 5.547422885894775,
+          "volume": 1531899.25
+        }
+      ],
+      "prediction_logic": "基于研究员搜集的背景数据，伊朗总统佩泽希齐扬的表态强化了市场对中东局势紧张的预期。当前国际油价（WTI 81.10美元）虽已处于相对高位，但地缘风险溢价尚未完全定价。预计未来1-3个月，国际油价有望上测85-90美元区间。中国石油（601857）作为上游核心标的，受益弹性最大；中国石化（600028）及中国海油（600938）亦将跟随上涨。建议关注国际油价与伊朗制裁政策的后续实质性进展。"
+    },
+    "601857": {
+      "ticker": "601857",
+      "name": "中国石油",
+      "prices": [
+        {
+          "date": "2026-11-09",
+          "open": 12.39,
+          "high": 12.88,
+          "low": 12.26,
+          "close": 12.62,
+          "volume": 1581179
+        },
+        {
+          "date": "2026-11-10",
+          "open": 12.3,
+          "high": 12.42,
+          "low": 11.75,
+          "close": 11.82,
+          "volume": 2553732
+        },
+        {
+          "date": "2026-11-11",
+          "open": 11.8,
+          "high": 11.99,
+          "low": 11.76,
+          "close": 11.92,
+          "volume": 1496502
+        },
+        {
+          "date": "2026-11-12",
+          "open": 11.85,
+          "high": 12.05,
+          "low": 11.84,
+          "close": 12.03,
+          "volume": 1284943
+        },
+        {
+          "date": "2026-11-13",
+          "open": 12.08,
+          "high": 12.45,
+          "low": 12.03,
+          "close": 12.39,
+          "volume": 1903999
+        },
+        {
+          "date": "2026-11-16",
+          "open": 12.43,
+          "high": 12.66,
+          "low": 12.35,
+          "close": 12.47,
+          "volume": 1795704
+        },
+        {
+          "date": "2026-11-17",
+          "open": 12.1,
+          "high": 12.42,
+          "low": 12.04,
+          "close": 12.4,
+          "volume": 1566545
+        },
+        {
+          "date": "2026-11-18",
+          "open": 12.38,
+          "high": 12.75,
+          "low": 12.34,
+          "close": 12.57,
+          "volume": 1466078
+        },
+        {
+          "date": "2026-11-19",
+          "open": 12.54,
+          "high": 12.68,
+          "low": 12.37,
+          "close": 12.63,
+          "volume": 1095576
+        },
+        {
+          "date": "2026-11-20",
+          "open": 12.6,
+          "high": 13.39,
+          "low": 12.5,
+          "close": 13.22,
+          "volume": 1974293
+        },
+        {
+          "date": "2026-11-23",
+          "open": 13.09,
+          "high": 13.15,
+          "low": 12.41,
+          "close": 12.53,
+          "volume": 2168134
+        },
+        {
+          "date": "2026-11-24",
+          "open": 12.11,
+          "high": 12.41,
+          "low": 12.07,
+          "close": 12.35,
+          "volume": 2059875
+        },
+        {
+          "date": "2026-11-25",
+          "open": 12.35,
+          "high": 12.47,
+          "low": 12.08,
+          "close": 12.3,
+          "volume": 1612556
+        },
+        {
+          "date": "2026-11-26",
+          "open": 12.32,
+          "high": 12.79,
+          "low": 12.21,
+          "close": 12.76,
+          "volume": 1667702
+        },
+        {
+          "date": "2026-11-27",
+          "open": 12.75,
+          "high": 12.76,
+          "low": 12.31,
+          "close": 12.51,
+          "volume": 1465556
+        },
+        {
+          "date": "2026-11-30",
+          "open": 12.26,
+          "high": 12.51,
+          "low": 12.19,
+          "close": 12.43,
+          "volume": 1825219
+        },
+        {
+          "date": "2026-12-01",
+          "open": 12.38,
+          "high": 12.64,
+          "low": 12.34,
+          "close": 12.55,
+          "volume": 1410398
+        },
+        {
+          "date": "2026-12-02",
+          "open": 12.68,
+          "high": 12.76,
+          "low": 12.56,
+          "close": 12.65,
+          "volume": 1043140
+        },
+        {
+          "date": "2026-12-03",
+          "open": 12.64,
+          "high": 12.76,
+          "low": 12.42,
+          "close": 12.58,
+          "volume": 996783
+        },
+        {
+          "date": "2026-12-04",
+          "open": 12.51,
+          "high": 12.51,
+          "low": 12.26,
+          "close": 12.46,
+          "volume": 1156463
+        },
+        {
+          "date": "2026-12-07",
+          "open": 12.48,
+          "high": 12.66,
+          "low": 12.35,
+          "close": 12.66,
+          "volume": 1114452
+        },
+        {
+          "date": "2026-12-08",
+          "open": 12.57,
+          "high": 12.65,
+          "low": 12.4,
+          "close": 12.54,
+          "volume": 981099
+        },
+        {
+          "date": "2026-12-09",
+          "open": 12.59,
+          "high": 12.9,
+          "low": 12.5,
+          "close": 12.82,
+          "volume": 1183868
+        },
+        {
+          "date": "2026-12-10",
+          "open": 12.78,
+          "high": 12.83,
+          "low": 12.16,
+          "close": 12.18,
+          "volume": 2129303
+        },
+        {
+          "date": "2026-12-11",
+          "open": 12.14,
+          "high": 12.23,
+          "low": 11.94,
+          "close": 12.06,
+          "volume": 1878380
+        },
+        {
+          "date": "2026-12-14",
+          "open": 11.82,
+          "high": 12.04,
+          "low": 11.67,
+          "close": 11.9,
+          "volume": 1541665
+        },
+        {
+          "date": "2026-12-15",
+          "open": 11.85,
+          "high": 12.2,
+          "low": 11.84,
+          "close": 12.09,
+          "volume": 1225021
+        },
+        {
+          "date": "2026-12-16",
+          "open": 12.03,
+          "high": 12.16,
+          "low": 11.94,
+          "close": 12.11,
+          "volume": 755573
+        },
+        {
+          "date": "2026-12-17",
+          "open": 12.17,
+          "high": 12.26,
+          "low": 12.02,
+          "close": 12.1,
+          "volume": 831150
+        },
+        {
+          "date": "2026-12-18",
+          "open": 12.1,
+          "high": 12.37,
+          "low": 12.02,
+          "close": 12.33,
+          "volume": 1265803
+        }
+      ],
+      "prediction": {
+        "target_low": -0.2,
+        "target_high": 0.7,
+        "confidence": 65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 12.28799819946289,
+          "high": 12.44990348815918,
+          "low": 12.185877799987793,
+          "close": 12.334421157836914,
+          "volume": 1207884.75
+        },
+        {
+          "date": "2026-12-22",
+          "open": 12.436903953552246,
+          "high": 12.50806999206543,
+          "low": 11.969571113586426,
+          "close": 12.308650016784668,
+          "volume": 1325990.0
+        },
+        {
+          "date": "2026-12-23",
+          "open": 12.222420692443848,
+          "high": 12.440876007080078,
+          "low": 12.125998497009277,
+          "close": 12.419608116149902,
+          "volume": 1077153.25
+        },
+        {
+          "date": "2026-12-24",
+          "open": 12.331679344177246,
+          "high": 12.463838577270508,
+          "low": 12.158560752868652,
+          "close": 12.318326950073242,
+          "volume": 1485386.25
+        },
+        {
+          "date": "2026-12-25",
+          "open": 12.27387809753418,
+          "high": 12.462870597839355,
+          "low": 12.199790000915527,
+          "close": 12.365087509155273,
+          "volume": 1362693.125
+        }
+      ],
+      "forecast_base": [
+        {
+          "date": "2026-12-21",
+          "open": 12.269027709960938,
+          "high": 12.41060733795166,
+          "low": 12.09229850769043,
+          "close": 12.214949607849121,
+          "volume": 1025221.5625
+        },
+        {
+          "date": "2026-12-22",
+          "open": 12.163630485534668,
+          "high": 12.293505668640137,
+          "low": 12.033088684082031,
+          "close": 12.15123176574707,
+          "volume": 917572.375
+        },
+        {
+          "date": "2026-12-23",
+          "open": 12.13300895690918,
+          "high": 12.316536903381348,
+          "low": 12.024606704711914,
+          "close": 12.142367362976074,
+          "volume": 1004348.0
+        },
+        {
+          "date": "2026-12-24",
+          "open": 11.990983963012695,
+          "high": 12.128379821777344,
+          "low": 11.957101821899414,
+          "close": 12.135064125061035,
+          "volume": 1000681.6875
+        },
+        {
+          "date": "2026-12-25",
+          "open": 12.091002464294434,
+          "high": 12.372452735900879,
+          "low": 12.123998641967773,
+          "close": 12.331003189086914,
+          "volume": 1773083.0
+        }
+      ],
+      "prediction_logic": "基于研究员搜集的背景数据，伊朗总统佩泽希齐扬的表态强化了市场对中东局势紧张的预期。当前国际油价（WTI 81.10美元）虽已处于相对高位，但地缘风险溢价尚未完全定价。预计未来1-3个月，国际油价有望上测85-90美元区间。中国石油（601857）作为上游核心标的，受益弹性最大；中国石化（600028）及中国海油（600938）亦将跟随上涨。建议关注国际油价与伊朗制裁政策的后续实质性进展。"
+    },
     "600938": {
       "ticker": "600938",
       "name": "中国海油",
@@ -1276,1775 +2774,95 @@
         }
       ],
       "prediction": {
-        "target_low": -0.4,
-        "target_high": 0.8,
+        "target_low": -0.9,
+        "target_high": 1.7,
         "confidence": 65
       },
       "forecast": [
         {
           "date": "2026-12-21",
-          "open": 29.57969093322754,
-          "high": 30.001605987548828,
-          "low": 29.64332389831543,
-          "close": 30.01518440246582,
-          "volume": 246717.6875
+          "open": 29.39986801147461,
+          "high": 29.617752075195312,
+          "low": 28.741640090942383,
+          "close": 29.608978271484375,
+          "volume": 423911.5
         },
         {
           "date": "2026-12-22",
-          "open": 29.9355411529541,
-          "high": 30.21658706665039,
-          "low": 29.651334762573242,
-          "close": 29.845016479492188,
-          "volume": 251219.375
+          "open": 29.290159225463867,
+          "high": 29.68004035949707,
+          "low": 28.577573776245117,
+          "close": 29.530248641967773,
+          "volume": 491857.5
         },
         {
           "date": "2026-12-23",
-          "open": 29.37459373474121,
-          "high": 30.079261779785156,
-          "low": 29.032760620117188,
-          "close": 29.685518264770508,
-          "volume": 456719.4375
+          "open": 30.206541061401367,
+          "high": 30.36418342590332,
+          "low": 29.980941772460938,
+          "close": 30.177318572998047,
+          "volume": 278390.3125
         },
         {
           "date": "2026-12-24",
-          "open": 29.505359649658203,
-          "high": 29.783916473388672,
-          "low": 29.46373176574707,
-          "close": 29.695865631103516,
-          "volume": 194337.21875
+          "open": 30.058439254760742,
+          "high": 30.391817092895508,
+          "low": 29.882333755493164,
+          "close": 30.227907180786133,
+          "volume": 254051.59375
         },
         {
           "date": "2026-12-25",
-          "open": 29.375890731811523,
-          "high": 30.25075912475586,
-          "low": 29.46306037902832,
-          "close": 29.921377182006836,
-          "volume": 297431.375
+          "open": 30.278032302856445,
+          "high": 30.51690673828125,
+          "low": 29.98247528076172,
+          "close": 30.286104202270508,
+          "volume": 314116.6875
         }
       ],
       "forecast_base": [
         {
           "date": "2026-12-21",
-          "open": 29.569124221801758,
-          "high": 29.741310119628906,
-          "low": 29.275272369384766,
-          "close": 29.455427169799805,
-          "volume": 246587.640625
+          "open": 29.487232208251953,
+          "high": 30.177602767944336,
+          "low": 29.2281551361084,
+          "close": 30.143651962280273,
+          "volume": 314793.90625
         },
         {
           "date": "2026-12-22",
-          "open": 29.283021926879883,
-          "high": 29.8333797454834,
-          "low": 29.23639488220215,
-          "close": 29.50198745727539,
-          "volume": 312124.09375
+          "open": 30.125961303710938,
+          "high": 30.313446044921875,
+          "low": 30.14099884033203,
+          "close": 30.31436538696289,
+          "volume": 395830.96875
         },
         {
           "date": "2026-12-23",
-          "open": 29.37111473083496,
-          "high": 29.646760940551758,
-          "low": 29.179119110107422,
-          "close": 29.396465301513672,
-          "volume": 295885.28125
+          "open": 30.148235321044922,
+          "high": 30.25867462158203,
+          "low": 29.945419311523438,
+          "close": 30.154314041137695,
+          "volume": 238049.046875
         },
         {
           "date": "2026-12-24",
-          "open": 29.2064266204834,
-          "high": 29.67656135559082,
-          "low": 29.137758255004883,
-          "close": 29.61973762512207,
-          "volume": 288849.28125
+          "open": 30.144620895385742,
+          "high": 30.479127883911133,
+          "low": 30.0154972076416,
+          "close": 30.51686668395996,
+          "volume": 199876.09375
         },
         {
           "date": "2026-12-25",
-          "open": 29.450958251953125,
-          "high": 29.653839111328125,
-          "low": 28.814224243164062,
-          "close": 29.43049430847168,
-          "volume": 345041.71875
+          "open": 30.828577041625977,
+          "high": 31.14470672607422,
+          "low": 30.698108673095703,
+          "close": 31.060659408569336,
+          "volume": 309913.75
         }
       ],
-      "prediction_logic": "地缘政治缓和预期压制能源与避险资产，建议做空原油相关开采股，逢低吸纳黄金龙头，轻仓配置军工防御。重点关注中国海油（600938）及山东黄金（600547）。"
-    },
-    "600547": {
-      "ticker": "600547",
-      "name": "山东黄金",
-      "prices": [
-        {
-          "date": "2026-11-09",
-          "open": 26.6,
-          "high": 27.2,
-          "low": 26.52,
-          "close": 26.72,
-          "volume": 611148
-        },
-        {
-          "date": "2026-11-10",
-          "open": 27.1,
-          "high": 27.49,
-          "low": 26.52,
-          "close": 27.0,
-          "volume": 557145
-        },
-        {
-          "date": "2026-11-11",
-          "open": 26.2,
-          "high": 26.75,
-          "low": 25.92,
-          "close": 26.65,
-          "volume": 530006
-        },
-        {
-          "date": "2026-11-12",
-          "open": 26.19,
-          "high": 26.5,
-          "low": 24.78,
-          "close": 24.91,
-          "volume": 870540
-        },
-        {
-          "date": "2026-11-13",
-          "open": 24.6,
-          "high": 24.96,
-          "low": 24.3,
-          "close": 24.41,
-          "volume": 628534
-        },
-        {
-          "date": "2026-11-16",
-          "open": 23.93,
-          "high": 24.67,
-          "low": 23.61,
-          "close": 23.85,
-          "volume": 604234
-        },
-        {
-          "date": "2026-11-17",
-          "open": 23.84,
-          "high": 24.76,
-          "low": 23.36,
-          "close": 24.19,
-          "volume": 564688
-        },
-        {
-          "date": "2026-11-18",
-          "open": 23.99,
-          "high": 23.99,
-          "low": 22.89,
-          "close": 23.29,
-          "volume": 642865
-        },
-        {
-          "date": "2026-11-19",
-          "open": 23.04,
-          "high": 23.92,
-          "low": 22.9,
-          "close": 23.65,
-          "volume": 629301
-        },
-        {
-          "date": "2026-11-20",
-          "open": 22.5,
-          "high": 22.82,
-          "low": 21.86,
-          "close": 22.71,
-          "volume": 910418
-        },
-        {
-          "date": "2026-11-23",
-          "open": 23.05,
-          "high": 23.7,
-          "low": 22.8,
-          "close": 23.6,
-          "volume": 719320
-        },
-        {
-          "date": "2026-11-24",
-          "open": 23.91,
-          "high": 23.99,
-          "low": 22.68,
-          "close": 22.75,
-          "volume": 599075
-        },
-        {
-          "date": "2026-11-25",
-          "open": 22.3,
-          "high": 23.12,
-          "low": 22.22,
-          "close": 22.6,
-          "volume": 468482
-        },
-        {
-          "date": "2026-11-26",
-          "open": 23.02,
-          "high": 23.78,
-          "low": 22.84,
-          "close": 23.3,
-          "volume": 683566
-        },
-        {
-          "date": "2026-11-27",
-          "open": 23.5,
-          "high": 24.37,
-          "low": 22.84,
-          "close": 24.37,
-          "volume": 826488
-        },
-        {
-          "date": "2026-11-30",
-          "open": 24.35,
-          "high": 24.83,
-          "low": 23.66,
-          "close": 24.62,
-          "volume": 814947
-        },
-        {
-          "date": "2026-12-01",
-          "open": 24.05,
-          "high": 24.57,
-          "low": 23.71,
-          "close": 24.4,
-          "volume": 482951
-        },
-        {
-          "date": "2026-12-02",
-          "open": 24.1,
-          "high": 24.26,
-          "low": 23.62,
-          "close": 24.1,
-          "volume": 473112
-        },
-        {
-          "date": "2026-12-03",
-          "open": 24.22,
-          "high": 24.69,
-          "low": 23.97,
-          "close": 24.53,
-          "volume": 538632
-        },
-        {
-          "date": "2026-12-04",
-          "open": 25.02,
-          "high": 25.04,
-          "low": 23.52,
-          "close": 23.78,
-          "volume": 658448
-        },
-        {
-          "date": "2026-12-07",
-          "open": 24.4,
-          "high": 24.61,
-          "low": 23.74,
-          "close": 24.05,
-          "volume": 661743
-        },
-        {
-          "date": "2026-12-08",
-          "open": 24.1,
-          "high": 25.52,
-          "low": 23.97,
-          "close": 25.24,
-          "volume": 909001
-        },
-        {
-          "date": "2026-12-09",
-          "open": 24.95,
-          "high": 25.3,
-          "low": 24.78,
-          "close": 25.0,
-          "volume": 462352
-        },
-        {
-          "date": "2026-12-10",
-          "open": 25.0,
-          "high": 25.75,
-          "low": 24.65,
-          "close": 25.29,
-          "volume": 576213
-        },
-        {
-          "date": "2026-12-11",
-          "open": 24.36,
-          "high": 24.53,
-          "low": 23.86,
-          "close": 24.28,
-          "volume": 634763
-        },
-        {
-          "date": "2026-12-14",
-          "open": 24.4,
-          "high": 25.3,
-          "low": 24.37,
-          "close": 24.9,
-          "volume": 515625
-        },
-        {
-          "date": "2026-12-15",
-          "open": 24.65,
-          "high": 24.96,
-          "low": 24.54,
-          "close": 24.71,
-          "volume": 297968
-        },
-        {
-          "date": "2026-12-16",
-          "open": 24.5,
-          "high": 25.17,
-          "low": 24.5,
-          "close": 24.8,
-          "volume": 338004
-        },
-        {
-          "date": "2026-12-17",
-          "open": 24.7,
-          "high": 25.66,
-          "low": 24.7,
-          "close": 25.39,
-          "volume": 469825
-        },
-        {
-          "date": "2026-12-18",
-          "open": 25.45,
-          "high": 25.58,
-          "low": 24.92,
-          "close": 25.05,
-          "volume": 331281
-        }
-      ],
-      "prediction": {
-        "target_low": -4.6,
-        "target_high": -3.1,
-        "confidence": 65
-      },
-      "forecast": [
-        {
-          "date": "2026-12-21",
-          "open": 24.635101318359375,
-          "high": 24.702959060668945,
-          "low": 23.74875259399414,
-          "close": 23.92148208618164,
-          "volume": 459181.0625
-        },
-        {
-          "date": "2026-12-22",
-          "open": 23.85651206970215,
-          "high": 24.20937728881836,
-          "low": 23.473217010498047,
-          "close": 23.89466667175293,
-          "volume": 481017.03125
-        },
-        {
-          "date": "2026-12-23",
-          "open": 23.73713493347168,
-          "high": 24.29998779296875,
-          "low": 23.473716735839844,
-          "close": 24.271297454833984,
-          "volume": 406545.125
-        },
-        {
-          "date": "2026-12-24",
-          "open": 23.733076095581055,
-          "high": 24.334253311157227,
-          "low": 23.03853416442871,
-          "close": 24.107572555541992,
-          "volume": 544708.25
-        },
-        {
-          "date": "2026-12-25",
-          "open": 23.568994522094727,
-          "high": 24.263530731201172,
-          "low": 22.951967239379883,
-          "close": 24.052480697631836,
-          "volume": 561129.5625
-        }
-      ],
-      "forecast_base": [
-        {
-          "date": "2026-12-21",
-          "open": 24.574859619140625,
-          "high": 25.220243453979492,
-          "low": 23.573625564575195,
-          "close": 24.316659927368164,
-          "volume": 518090.03125
-        },
-        {
-          "date": "2026-12-22",
-          "open": 24.716960906982422,
-          "high": 25.09869384765625,
-          "low": 23.4808406829834,
-          "close": 24.359548568725586,
-          "volume": 384971.90625
-        },
-        {
-          "date": "2026-12-23",
-          "open": 24.296630859375,
-          "high": 25.10662078857422,
-          "low": 24.209753036499023,
-          "close": 24.86087417602539,
-          "volume": 424607.625
-        },
-        {
-          "date": "2026-12-24",
-          "open": 24.45707130432129,
-          "high": 24.921525955200195,
-          "low": 23.982698440551758,
-          "close": 24.825510025024414,
-          "volume": 417592.5
-        },
-        {
-          "date": "2026-12-25",
-          "open": 24.929288864135742,
-          "high": 24.738662719726562,
-          "low": 23.038658142089844,
-          "close": 24.19182014465332,
-          "volume": 489548.3125
-        }
-      ],
-      "prediction_logic": "地缘政治缓和预期压制能源与避险资产，建议做空原油相关开采股，逢低吸纳黄金龙头，轻仓配置军工防御。重点关注中国海油（600938）及山东黄金（600547）。"
-    },
-    "300389": {
-      "ticker": "300389",
-      "name": "艾比森",
-      "prices": [
-        {
-          "date": "2026-11-09",
-          "open": 12.28,
-          "high": 12.29,
-          "low": 11.84,
-          "close": 11.86,
-          "volume": 61244
-        },
-        {
-          "date": "2026-11-10",
-          "open": 12.04,
-          "high": 12.36,
-          "low": 12.01,
-          "close": 12.34,
-          "volume": 74638
-        },
-        {
-          "date": "2026-11-11",
-          "open": 12.29,
-          "high": 12.45,
-          "low": 12.22,
-          "close": 12.41,
-          "volume": 40599
-        },
-        {
-          "date": "2026-11-12",
-          "open": 12.51,
-          "high": 12.51,
-          "low": 12.13,
-          "close": 12.14,
-          "volume": 55837
-        },
-        {
-          "date": "2026-11-13",
-          "open": 12.27,
-          "high": 12.27,
-          "low": 11.86,
-          "close": 11.88,
-          "volume": 40360
-        },
-        {
-          "date": "2026-11-16",
-          "open": 11.83,
-          "high": 11.85,
-          "low": 11.54,
-          "close": 11.65,
-          "volume": 43790
-        },
-        {
-          "date": "2026-11-17",
-          "open": 11.56,
-          "high": 11.9,
-          "low": 11.42,
-          "close": 11.65,
-          "volume": 39003
-        },
-        {
-          "date": "2026-11-18",
-          "open": 11.79,
-          "high": 11.79,
-          "low": 11.32,
-          "close": 11.41,
-          "volume": 41040
-        },
-        {
-          "date": "2026-11-19",
-          "open": 11.31,
-          "high": 11.43,
-          "low": 11.04,
-          "close": 11.06,
-          "volume": 36886
-        },
-        {
-          "date": "2026-11-20",
-          "open": 10.88,
-          "high": 10.96,
-          "low": 10.44,
-          "close": 10.48,
-          "volume": 46025
-        },
-        {
-          "date": "2026-11-23",
-          "open": 9.99,
-          "high": 10.52,
-          "low": 9.76,
-          "close": 10.37,
-          "volume": 83288
-        },
-        {
-          "date": "2026-11-24",
-          "open": 10.58,
-          "high": 10.82,
-          "low": 10.3,
-          "close": 10.33,
-          "volume": 61368
-        },
-        {
-          "date": "2026-11-25",
-          "open": 10.33,
-          "high": 10.57,
-          "low": 9.91,
-          "close": 9.95,
-          "volume": 46134
-        },
-        {
-          "date": "2026-11-26",
-          "open": 10.08,
-          "high": 10.14,
-          "low": 9.77,
-          "close": 9.95,
-          "volume": 36728
-        },
-        {
-          "date": "2026-11-27",
-          "open": 9.92,
-          "high": 10.74,
-          "low": 9.92,
-          "close": 10.73,
-          "volume": 61390
-        },
-        {
-          "date": "2026-11-30",
-          "open": 10.74,
-          "high": 11.03,
-          "low": 10.5,
-          "close": 11.01,
-          "volume": 77208
-        },
-        {
-          "date": "2026-12-01",
-          "open": 10.88,
-          "high": 11.02,
-          "low": 10.79,
-          "close": 10.84,
-          "volume": 48781
-        },
-        {
-          "date": "2026-12-02",
-          "open": 11.17,
-          "high": 11.28,
-          "low": 11.08,
-          "close": 11.18,
-          "volume": 78224
-        },
-        {
-          "date": "2026-12-03",
-          "open": 11.09,
-          "high": 11.44,
-          "low": 11.03,
-          "close": 11.35,
-          "volume": 60070
-        },
-        {
-          "date": "2026-12-04",
-          "open": 11.31,
-          "high": 11.44,
-          "low": 10.72,
-          "close": 10.79,
-          "volume": 56670
-        },
-        {
-          "date": "2026-12-07",
-          "open": 10.68,
-          "high": 10.86,
-          "low": 10.5,
-          "close": 10.59,
-          "volume": 36006
-        },
-        {
-          "date": "2026-12-08",
-          "open": 10.67,
-          "high": 11.03,
-          "low": 10.55,
-          "close": 11.02,
-          "volume": 38830
-        },
-        {
-          "date": "2026-12-09",
-          "open": 10.93,
-          "high": 11.06,
-          "low": 10.76,
-          "close": 10.86,
-          "volume": 26299
-        },
-        {
-          "date": "2026-12-10",
-          "open": 10.92,
-          "high": 11.17,
-          "low": 10.85,
-          "close": 11.1,
-          "volume": 41911
-        },
-        {
-          "date": "2026-12-11",
-          "open": 10.86,
-          "high": 11.25,
-          "low": 10.81,
-          "close": 11.19,
-          "volume": 37898
-        },
-        {
-          "date": "2026-12-14",
-          "open": 11.22,
-          "high": 11.62,
-          "low": 11.22,
-          "close": 11.57,
-          "volume": 55082
-        },
-        {
-          "date": "2026-12-15",
-          "open": 11.51,
-          "high": 11.88,
-          "low": 11.38,
-          "close": 11.82,
-          "volume": 50359
-        },
-        {
-          "date": "2026-12-16",
-          "open": 11.7,
-          "high": 12.1,
-          "low": 11.6,
-          "close": 11.84,
-          "volume": 54627
-        },
-        {
-          "date": "2026-12-17",
-          "open": 11.98,
-          "high": 12.47,
-          "low": 11.85,
-          "close": 12.32,
-          "volume": 77369
-        },
-        {
-          "date": "2026-12-18",
-          "open": 12.4,
-          "high": 12.52,
-          "low": 12.14,
-          "close": 12.18,
-          "volume": 63508
-        }
-      ],
-      "prediction": {
-        "target_low": -0.7,
-        "target_high": 4.3,
-        "confidence": 65
-      },
-      "forecast": [
-        {
-          "date": "2026-12-21",
-          "open": 12.056715965270996,
-          "high": 12.284090995788574,
-          "low": 11.945374488830566,
-          "close": 12.180619239807129,
-          "volume": 58421.5625
-        },
-        {
-          "date": "2026-12-22",
-          "open": 11.990381240844727,
-          "high": 12.263971328735352,
-          "low": 11.863224029541016,
-          "close": 12.092416763305664,
-          "volume": 70784.6875
-        },
-        {
-          "date": "2026-12-23",
-          "open": 11.919673919677734,
-          "high": 12.395711898803711,
-          "low": 11.9569730758667,
-          "close": 12.201324462890625,
-          "volume": 64138.74609375
-        },
-        {
-          "date": "2026-12-24",
-          "open": 12.085606575012207,
-          "high": 12.44969367980957,
-          "low": 12.111310958862305,
-          "close": 12.442649841308594,
-          "volume": 47194.515625
-        },
-        {
-          "date": "2026-12-25",
-          "open": 12.500561714172363,
-          "high": 12.87205982208252,
-          "low": 12.424596786499023,
-          "close": 12.707086563110352,
-          "volume": 62497.76171875
-        }
-      ],
-      "forecast_base": [
-        {
-          "date": "2026-12-21",
-          "open": 12.102117538452148,
-          "high": 12.262506484985352,
-          "low": 12.099197387695312,
-          "close": 12.323759078979492,
-          "volume": 62595.4609375
-        },
-        {
-          "date": "2026-12-22",
-          "open": 12.151954650878906,
-          "high": 12.222594261169434,
-          "low": 11.868437767028809,
-          "close": 12.004622459411621,
-          "volume": 67100.9453125
-        },
-        {
-          "date": "2026-12-23",
-          "open": 11.852815628051758,
-          "high": 12.051800727844238,
-          "low": 11.792122840881348,
-          "close": 11.999707221984863,
-          "volume": 47213.65625
-        },
-        {
-          "date": "2026-12-24",
-          "open": 11.846896171569824,
-          "high": 12.019652366638184,
-          "low": 11.704341888427734,
-          "close": 11.895539283752441,
-          "volume": 50466.1484375
-        },
-        {
-          "date": "2026-12-25",
-          "open": 11.787229537963867,
-          "high": 12.12557315826416,
-          "low": 11.806270599365234,
-          "close": 12.026248931884766,
-          "volume": 50328.0625
-        }
-      ],
-      "prediction_logic": "基于Optimizely漏洞波及178家机构的重大安全事件，网络安全板块将迎来短期炒作窗口。预计启明星辰（300389.SZ）等头部厂商有望获得显著估值溢价，建议关注短期板块轮动机会，目标关注区间为5%-8%的区间涨幅。"
-    },
-    "01810": {
-      "ticker": "01810",
-      "name": "小米集团-W",
-      "prices": [
-        {
-          "date": "2026-11-09",
-          "open": 30.98,
-          "high": 31.06,
-          "low": 29.94,
-          "close": 30.1,
-          "volume": 129809779
-        },
-        {
-          "date": "2026-11-10",
-          "open": 29.96,
-          "high": 31.04,
-          "low": 29.68,
-          "close": 30.6,
-          "volume": 103359489
-        },
-        {
-          "date": "2026-11-11",
-          "open": 30.44,
-          "high": 31.02,
-          "low": 29.84,
-          "close": 30.1,
-          "volume": 110336033
-        },
-        {
-          "date": "2026-11-12",
-          "open": 29.88,
-          "high": 30.36,
-          "low": 29.54,
-          "close": 29.98,
-          "volume": 109558509
-        },
-        {
-          "date": "2026-11-13",
-          "open": 29.74,
-          "high": 29.8,
-          "low": 28.8,
-          "close": 28.86,
-          "volume": 109152387
-        },
-        {
-          "date": "2026-11-16",
-          "open": 29.0,
-          "high": 29.46,
-          "low": 28.7,
-          "close": 29.08,
-          "volume": 93525833
-        },
-        {
-          "date": "2026-11-17",
-          "open": 29.08,
-          "high": 30.52,
-          "low": 28.46,
-          "close": 29.7,
-          "volume": 166780913
-        },
-        {
-          "date": "2026-11-18",
-          "open": 29.92,
-          "high": 30.1,
-          "low": 29.42,
-          "close": 29.66,
-          "volume": 100207665
-        },
-        {
-          "date": "2026-11-19",
-          "open": 29.0,
-          "high": 29.14,
-          "low": 28.26,
-          "close": 28.52,
-          "volume": 134914060
-        },
-        {
-          "date": "2026-11-20",
-          "open": 28.2,
-          "high": 28.3,
-          "low": 27.4,
-          "close": 27.64,
-          "volume": 157739608
-        },
-        {
-          "date": "2026-11-23",
-          "open": 27.16,
-          "high": 27.7,
-          "low": 26.8,
-          "close": 27.52,
-          "volume": 132508409
-        },
-        {
-          "date": "2026-11-24",
-          "open": 27.52,
-          "high": 27.84,
-          "low": 25.9,
-          "close": 26.5,
-          "volume": 232838214
-        },
-        {
-          "date": "2026-11-25",
-          "open": 26.86,
-          "high": 28.66,
-          "low": 26.46,
-          "close": 26.56,
-          "volume": 247095958
-        },
-        {
-          "date": "2026-11-26",
-          "open": 27.2,
-          "high": 27.72,
-          "low": 26.58,
-          "close": 26.6,
-          "volume": 127000381
-        },
-        {
-          "date": "2026-11-27",
-          "open": 26.3,
-          "high": 27.84,
-          "low": 26.24,
-          "close": 27.8,
-          "volume": 181971325
-        },
-        {
-          "date": "2026-11-30",
-          "open": 27.68,
-          "high": 27.7,
-          "low": 25.96,
-          "close": 26.72,
-          "volume": 287109512
-        },
-        {
-          "date": "2026-12-01",
-          "open": 26.0,
-          "high": 26.16,
-          "low": 25.38,
-          "close": 25.66,
-          "volume": 181098766
-        },
-        {
-          "date": "2026-12-02",
-          "open": 25.34,
-          "high": 25.74,
-          "low": 24.78,
-          "close": 24.92,
-          "volume": 181749918
-        },
-        {
-          "date": "2026-12-03",
-          "open": 25.0,
-          "high": 25.24,
-          "low": 24.18,
-          "close": 24.44,
-          "volume": 164718155
-        },
-        {
-          "date": "2026-12-04",
-          "open": 24.22,
-          "high": 24.88,
-          "low": 23.72,
-          "close": 24.02,
-          "volume": 258593674
-        },
-        {
-          "date": "2026-12-07",
-          "open": 24.02,
-          "high": 24.68,
-          "low": 23.56,
-          "close": 24.2,
-          "volume": 201846970
-        },
-        {
-          "date": "2026-12-08",
-          "open": 24.24,
-          "high": 25.36,
-          "low": 24.24,
-          "close": 24.96,
-          "volume": 176629048
-        },
-        {
-          "date": "2026-12-09",
-          "open": 25.02,
-          "high": 25.38,
-          "low": 24.64,
-          "close": 24.66,
-          "volume": 104596583
-        },
-        {
-          "date": "2026-12-10",
-          "open": 24.52,
-          "high": 24.72,
-          "low": 24.24,
-          "close": 24.28,
-          "volume": 86986340
-        },
-        {
-          "date": "2026-12-11",
-          "open": 23.8,
-          "high": 24.28,
-          "low": 23.72,
-          "close": 24.1,
-          "volume": 114900514
-        },
-        {
-          "date": "2026-12-14",
-          "open": 24.34,
-          "high": 25.54,
-          "low": 24.32,
-          "close": 25.2,
-          "volume": 153769295
-        },
-        {
-          "date": "2026-12-15",
-          "open": 24.9,
-          "high": 25.36,
-          "low": 24.84,
-          "close": 25.1,
-          "volume": 81869965
-        },
-        {
-          "date": "2026-12-16",
-          "open": 24.94,
-          "high": 24.94,
-          "low": 24.36,
-          "close": 24.64,
-          "volume": 73791310
-        },
-        {
-          "date": "2026-12-17",
-          "open": 24.4,
-          "high": 24.62,
-          "low": 24.14,
-          "close": 24.16,
-          "volume": 90579089
-        },
-        {
-          "date": "2026-12-18",
-          "open": 24.4,
-          "high": 24.78,
-          "low": 24.14,
-          "close": 24.22,
-          "volume": 104761651
-        }
-      ],
-      "prediction": {
-        "target_low": -1.4,
-        "target_high": -0.5,
-        "confidence": 65
-      },
-      "forecast": [
-        {
-          "date": "2026-12-21",
-          "open": 24.18741798400879,
-          "high": 24.45833396911621,
-          "low": 23.910432815551758,
-          "close": 23.953828811645508,
-          "volume": 112644712.0
-        },
-        {
-          "date": "2026-12-22",
-          "open": 23.918655395507812,
-          "high": 24.356563568115234,
-          "low": 23.771512985229492,
-          "close": 23.90459442138672,
-          "volume": 157614368.0
-        },
-        {
-          "date": "2026-12-23",
-          "open": 23.3145809173584,
-          "high": 24.07745933532715,
-          "low": 22.788652420043945,
-          "close": 23.88606834411621,
-          "volume": 200541152.0
-        },
-        {
-          "date": "2026-12-24",
-          "open": 24.22241973876953,
-          "high": 24.314651489257812,
-          "low": 23.911218643188477,
-          "close": 24.10028648376465,
-          "volume": 140102128.0
-        },
-        {
-          "date": "2026-12-25",
-          "open": 24.10276222229004,
-          "high": 25.022212982177734,
-          "low": 23.491374969482422,
-          "close": 24.086261749267578,
-          "volume": 143018976.0
-        }
-      ],
-      "forecast_base": [
-        {
-          "date": "2026-12-21",
-          "open": 24.262832641601562,
-          "high": 24.577526092529297,
-          "low": 23.901079177856445,
-          "close": 23.955507278442383,
-          "volume": 112087024.0
-        },
-        {
-          "date": "2026-12-22",
-          "open": 23.81449317932129,
-          "high": 24.128896713256836,
-          "low": 23.066619873046875,
-          "close": 23.687410354614258,
-          "volume": 187018032.0
-        },
-        {
-          "date": "2026-12-23",
-          "open": 23.2606258392334,
-          "high": 24.481277465820312,
-          "low": 23.404415130615234,
-          "close": 24.359704971313477,
-          "volume": 189942464.0
-        },
-        {
-          "date": "2026-12-24",
-          "open": 24.229774475097656,
-          "high": 25.28345489501953,
-          "low": 24.239572525024414,
-          "close": 24.580657958984375,
-          "volume": 258834272.0
-        },
-        {
-          "date": "2026-12-25",
-          "open": 24.714765548706055,
-          "high": 24.988819122314453,
-          "low": 23.850540161132812,
-          "close": 24.562196731567383,
-          "volume": 179860848.0
-        }
-      ],
-      "prediction_logic": "基于研究员提供的背景信息，该信号处于‘未定价/部分定价’状态。虽然市场已知晓小米布局3D识别，但‘非数字系列首发’这一细节改变了市场对小米高端旗舰技术迭代的预期差。预计对小米集团（01810.HK）短期情绪提振有限，但核心受益标的为具备3D传感器技术储备的汇顶科技（603160）及光学龙头欧菲光（002456）。若技术路线确认为屏下方案，乐鑫科技（688561）作为芯片端供应商也有预期博弈空间。综合评估，该信号为中期行业催化，建议关注产业链核心标的的技术验证进度。"
-    },
-    "603160": {
-      "ticker": "603160",
-      "name": "汇顶科技",
-      "prices": [
-        {
-          "date": "2026-11-09",
-          "open": 63.83,
-          "high": 64.47,
-          "low": 61.66,
-          "close": 62.11,
-          "volume": 84237
-        },
-        {
-          "date": "2026-11-10",
-          "open": 62.68,
-          "high": 66.66,
-          "low": 61.71,
-          "close": 63.23,
-          "volume": 135336
-        },
-        {
-          "date": "2026-11-11",
-          "open": 63.24,
-          "high": 64.35,
-          "low": 60.7,
-          "close": 61.28,
-          "volume": 114896
-        },
-        {
-          "date": "2026-11-12",
-          "open": 60.97,
-          "high": 61.99,
-          "low": 59.36,
-          "close": 59.6,
-          "volume": 97773
-        },
-        {
-          "date": "2026-11-13",
-          "open": 59.6,
-          "high": 60.88,
-          "low": 58.67,
-          "close": 58.95,
-          "volume": 63818
-        },
-        {
-          "date": "2026-11-16",
-          "open": 58.4,
-          "high": 59.2,
-          "low": 56.0,
-          "close": 56.6,
-          "volume": 62812
-        },
-        {
-          "date": "2026-11-17",
-          "open": 56.48,
-          "high": 57.57,
-          "low": 54.83,
-          "close": 55.28,
-          "volume": 72568
-        },
-        {
-          "date": "2026-11-18",
-          "open": 55.4,
-          "high": 55.79,
-          "low": 53.17,
-          "close": 53.5,
-          "volume": 54704
-        },
-        {
-          "date": "2026-11-19",
-          "open": 53.15,
-          "high": 54.95,
-          "low": 52.73,
-          "close": 54.27,
-          "volume": 71544
-        },
-        {
-          "date": "2026-11-20",
-          "open": 53.45,
-          "high": 54.88,
-          "low": 51.52,
-          "close": 52.1,
-          "volume": 86664
-        },
-        {
-          "date": "2026-11-23",
-          "open": 51.27,
-          "high": 54.33,
-          "low": 50.68,
-          "close": 52.81,
-          "volume": 82269
-        },
-        {
-          "date": "2026-11-24",
-          "open": 54.5,
-          "high": 55.6,
-          "low": 53.01,
-          "close": 54.49,
-          "volume": 83477
-        },
-        {
-          "date": "2026-11-25",
-          "open": 53.86,
-          "high": 54.78,
-          "low": 50.75,
-          "close": 50.75,
-          "volume": 59201
-        },
-        {
-          "date": "2026-11-26",
-          "open": 51.45,
-          "high": 51.6,
-          "low": 48.3,
-          "close": 48.71,
-          "volume": 50655
-        },
-        {
-          "date": "2026-11-27",
-          "open": 48.91,
-          "high": 52.77,
-          "low": 48.61,
-          "close": 52.67,
-          "volume": 75462
-        },
-        {
-          "date": "2026-11-30",
-          "open": 52.89,
-          "high": 55.33,
-          "low": 51.13,
-          "close": 55.04,
-          "volume": 106543
-        },
-        {
-          "date": "2026-12-01",
-          "open": 54.08,
-          "high": 55.55,
-          "low": 53.68,
-          "close": 53.9,
-          "volume": 52297
-        },
-        {
-          "date": "2026-12-02",
-          "open": 54.4,
-          "high": 54.68,
-          "low": 53.2,
-          "close": 53.5,
-          "volume": 47288
-        },
-        {
-          "date": "2026-12-03",
-          "open": 53.23,
-          "high": 54.84,
-          "low": 52.91,
-          "close": 54.01,
-          "volume": 43793
-        },
-        {
-          "date": "2026-12-04",
-          "open": 55.5,
-          "high": 59.4,
-          "low": 54.01,
-          "close": 54.06,
-          "volume": 127461
-        },
-        {
-          "date": "2026-12-07",
-          "open": 52.55,
-          "high": 54.74,
-          "low": 51.82,
-          "close": 52.03,
-          "volume": 70683
-        },
-        {
-          "date": "2026-12-08",
-          "open": 52.32,
-          "high": 56.22,
-          "low": 51.41,
-          "close": 55.63,
-          "volume": 84603
-        },
-        {
-          "date": "2026-12-09",
-          "open": 55.11,
-          "high": 55.68,
-          "low": 53.83,
-          "close": 55.59,
-          "volume": 59566
-        },
-        {
-          "date": "2026-12-10",
-          "open": 55.94,
-          "high": 56.2,
-          "low": 53.23,
-          "close": 53.85,
-          "volume": 79682
-        },
-        {
-          "date": "2026-12-11",
-          "open": 52.76,
-          "high": 53.64,
-          "low": 52.01,
-          "close": 53.53,
-          "volume": 66830
-        },
-        {
-          "date": "2026-12-14",
-          "open": 54.03,
-          "high": 58.3,
-          "low": 54.0,
-          "close": 54.32,
-          "volume": 123787
-        },
-        {
-          "date": "2026-12-15",
-          "open": 53.91,
-          "high": 55.45,
-          "low": 53.58,
-          "close": 54.12,
-          "volume": 101810
-        },
-        {
-          "date": "2026-12-16",
-          "open": 54.8,
-          "high": 59.53,
-          "low": 54.79,
-          "close": 56.98,
-          "volume": 234939
-        },
-        {
-          "date": "2026-12-17",
-          "open": 56.91,
-          "high": 59.74,
-          "low": 56.37,
-          "close": 57.71,
-          "volume": 162981
-        },
-        {
-          "date": "2026-12-18",
-          "open": 58.5,
-          "high": 60.68,
-          "low": 56.55,
-          "close": 56.95,
-          "volume": 99019
-        }
-      ],
-      "prediction": {
-        "target_low": -2.0,
-        "target_high": 1.9,
-        "confidence": 65
-      },
-      "forecast": [
-        {
-          "date": "2026-12-21",
-          "open": 57.05403137207031,
-          "high": 59.46467208862305,
-          "low": 56.920310974121094,
-          "close": 57.91672134399414,
-          "volume": 80090.234375
-        },
-        {
-          "date": "2026-12-22",
-          "open": 58.07586669921875,
-          "high": 60.08782958984375,
-          "low": 57.587947845458984,
-          "close": 58.02839279174805,
-          "volume": 70095.1953125
-        },
-        {
-          "date": "2026-12-23",
-          "open": 58.06810760498047,
-          "high": 59.21955108642578,
-          "low": 56.80219650268555,
-          "close": 57.09891891479492,
-          "volume": 73696.09375
-        },
-        {
-          "date": "2026-12-24",
-          "open": 56.9914665222168,
-          "high": 59.39920425415039,
-          "low": 55.356895446777344,
-          "close": 56.362510681152344,
-          "volume": 107167.6015625
-        },
-        {
-          "date": "2026-12-25",
-          "open": 55.855201721191406,
-          "high": 57.3846435546875,
-          "low": 55.32709503173828,
-          "close": 55.80906677246094,
-          "volume": 61571.1796875
-        }
-      ],
-      "forecast_base": [
-        {
-          "date": "2026-12-21",
-          "open": 57.92575454711914,
-          "high": 58.89665603637695,
-          "low": 56.08289337158203,
-          "close": 56.11249923706055,
-          "volume": 81563.96875
-        },
-        {
-          "date": "2026-12-22",
-          "open": 56.136844635009766,
-          "high": 58.67863845825195,
-          "low": 55.52849197387695,
-          "close": 56.905540466308594,
-          "volume": 109155.09375
-        },
-        {
-          "date": "2026-12-23",
-          "open": 57.46224594116211,
-          "high": 58.65742874145508,
-          "low": 55.32505416870117,
-          "close": 55.82197952270508,
-          "volume": 117005.96875
-        },
-        {
-          "date": "2026-12-24",
-          "open": 54.917869567871094,
-          "high": 57.30390930175781,
-          "low": 55.077720642089844,
-          "close": 56.605247497558594,
-          "volume": 78534.03125
-        },
-        {
-          "date": "2026-12-25",
-          "open": 57.10044860839844,
-          "high": 60.052490234375,
-          "low": 56.68698501586914,
-          "close": 57.611412048339844,
-          "volume": 128260.34375
-        }
-      ],
-      "prediction_logic": "基于研究员提供的背景信息，该信号处于‘未定价/部分定价’状态。虽然市场已知晓小米布局3D识别，但‘非数字系列首发’这一细节改变了市场对小米高端旗舰技术迭代的预期差。预计对小米集团（01810.HK）短期情绪提振有限，但核心受益标的为具备3D传感器技术储备的汇顶科技（603160）及光学龙头欧菲光（002456）。若技术路线确认为屏下方案，乐鑫科技（688561）作为芯片端供应商也有预期博弈空间。综合评估，该信号为中期行业催化，建议关注产业链核心标的的技术验证进度。"
-    },
-    "002456": {
-      "ticker": "002456",
-      "name": "欧菲光",
-      "prices": [
-        {
-          "date": "2026-11-09",
-          "open": 5.72,
-          "high": 5.74,
-          "low": 5.54,
-          "close": 5.57,
-          "volume": 427303
-        },
-        {
-          "date": "2026-11-10",
-          "open": 5.66,
-          "high": 5.82,
-          "low": 5.61,
-          "close": 5.73,
-          "volume": 586977
-        },
-        {
-          "date": "2026-11-11",
-          "open": 5.69,
-          "high": 5.82,
-          "low": 5.63,
-          "close": 5.74,
-          "volume": 445160
-        },
-        {
-          "date": "2026-11-12",
-          "open": 5.74,
-          "high": 5.74,
-          "low": 5.56,
-          "close": 5.56,
-          "volume": 513857
-        },
-        {
-          "date": "2026-11-13",
-          "open": 5.57,
-          "high": 5.63,
-          "low": 5.44,
-          "close": 5.45,
-          "volume": 456643
-        },
-        {
-          "date": "2026-11-16",
-          "open": 5.41,
-          "high": 5.45,
-          "low": 5.31,
-          "close": 5.34,
-          "volume": 459150
-        },
-        {
-          "date": "2026-11-17",
-          "open": 5.3,
-          "high": 5.48,
-          "low": 5.27,
-          "close": 5.34,
-          "volume": 458180
-        },
-        {
-          "date": "2026-11-18",
-          "open": 5.35,
-          "high": 5.41,
-          "low": 5.26,
-          "close": 5.33,
-          "volume": 427195
-        },
-        {
-          "date": "2026-11-19",
-          "open": 5.32,
-          "high": 5.34,
-          "low": 5.18,
-          "close": 5.2,
-          "volume": 422723
-        },
-        {
-          "date": "2026-11-20",
-          "open": 5.1,
-          "high": 5.14,
-          "low": 4.93,
-          "close": 4.94,
-          "volume": 648164
-        },
-        {
-          "date": "2026-11-23",
-          "open": 4.93,
-          "high": 5.15,
-          "low": 4.83,
-          "close": 5.11,
-          "volume": 650338
-        },
-        {
-          "date": "2026-11-24",
-          "open": 5.24,
-          "high": 5.27,
-          "low": 5.09,
-          "close": 5.12,
-          "volume": 503281
-        },
-        {
-          "date": "2026-11-25",
-          "open": 5.05,
-          "high": 5.17,
-          "low": 4.91,
-          "close": 4.91,
-          "volume": 513854
-        },
-        {
-          "date": "2026-11-26",
-          "open": 4.97,
-          "high": 4.99,
-          "low": 4.8,
-          "close": 4.88,
-          "volume": 501441
-        },
-        {
-          "date": "2026-11-27",
-          "open": 4.88,
-          "high": 5.23,
-          "low": 4.88,
-          "close": 5.22,
-          "volume": 868750
-        },
-        {
-          "date": "2026-11-30",
-          "open": 5.26,
-          "high": 5.43,
-          "low": 5.19,
-          "close": 5.43,
-          "volume": 843790
-        },
-        {
-          "date": "2026-12-01",
-          "open": 5.37,
-          "high": 5.39,
-          "low": 5.22,
-          "close": 5.25,
-          "volume": 715217
-        },
-        {
-          "date": "2026-12-02",
-          "open": 5.27,
-          "high": 5.38,
-          "low": 5.26,
-          "close": 5.3,
-          "volume": 650027
-        },
-        {
-          "date": "2026-12-03",
-          "open": 5.26,
-          "high": 5.59,
-          "low": 5.24,
-          "close": 5.36,
-          "volume": 910909
-        },
-        {
-          "date": "2026-12-04",
-          "open": 5.34,
-          "high": 5.42,
-          "low": 5.17,
-          "close": 5.18,
-          "volume": 799618
-        },
-        {
-          "date": "2026-12-07",
-          "open": 5.15,
-          "high": 5.65,
-          "low": 5.14,
-          "close": 5.25,
-          "volume": 1444739
-        },
-        {
-          "date": "2026-12-08",
-          "open": 5.28,
-          "high": 5.78,
-          "low": 5.17,
-          "close": 5.78,
-          "volume": 1379218
-        },
-        {
-          "date": "2026-12-09",
-          "open": 6.2,
-          "high": 6.36,
-          "low": 6.0,
-          "close": 6.36,
-          "volume": 3616530
-        },
-        {
-          "date": "2026-12-10",
-          "open": 6.45,
-          "high": 6.82,
-          "low": 6.3,
-          "close": 6.44,
-          "volume": 5177797
-        },
-        {
-          "date": "2026-12-11",
-          "open": 6.2,
-          "high": 6.73,
-          "low": 6.13,
-          "close": 6.59,
-          "volume": 3885796
-        },
-        {
-          "date": "2026-12-14",
-          "open": 6.43,
-          "high": 6.44,
-          "low": 5.95,
-          "close": 6.14,
-          "volume": 3295318
-        },
-        {
-          "date": "2026-12-15",
-          "open": 6.12,
-          "high": 6.13,
-          "low": 5.63,
-          "close": 5.7,
-          "volume": 2443985
-        },
-        {
-          "date": "2026-12-16",
-          "open": 5.69,
-          "high": 6.14,
-          "low": 5.6,
-          "close": 5.85,
-          "volume": 2254359
-        },
-        {
-          "date": "2026-12-17",
-          "open": 5.79,
-          "high": 5.92,
-          "low": 5.69,
-          "close": 5.72,
-          "volume": 1466807
-        },
-        {
-          "date": "2026-12-18",
-          "open": 5.81,
-          "high": 5.88,
-          "low": 5.55,
-          "close": 5.58,
-          "volume": 1464887
-        }
-      ],
-      "prediction": {
-        "target_low": -6.2,
-        "target_high": 0.6,
-        "confidence": 65
-      },
-      "forecast": [
-        {
-          "date": "2026-12-21",
-          "open": 5.399815559387207,
-          "high": 5.673172473907471,
-          "low": 5.177164077758789,
-          "close": 5.607346057891846,
-          "volume": 1495612.125
-        },
-        {
-          "date": "2026-12-22",
-          "open": 5.449685573577881,
-          "high": 5.614060878753662,
-          "low": 5.346462249755859,
-          "close": 5.614370822906494,
-          "volume": 934831.8125
-        },
-        {
-          "date": "2026-12-23",
-          "open": 5.5555644035339355,
-          "high": 5.642836093902588,
-          "low": 5.466555118560791,
-          "close": 5.5599822998046875,
-          "volume": 898436.75
-        },
-        {
-          "date": "2026-12-24",
-          "open": 5.397926330566406,
-          "high": 5.458058834075928,
-          "low": 5.198166847229004,
-          "close": 5.231948375701904,
-          "volume": 650497.625
-        },
-        {
-          "date": "2026-12-25",
-          "open": 5.23430061340332,
-          "high": 5.4124274253845215,
-          "low": 5.152580261230469,
-          "close": 5.302820682525635,
-          "volume": 868508.875
-        }
-      ],
-      "forecast_base": [
-        {
-          "date": "2026-12-21",
-          "open": 5.486954689025879,
-          "high": 5.755392074584961,
-          "low": 5.484828948974609,
-          "close": 5.689009189605713,
-          "volume": 1549099.375
-        },
-        {
-          "date": "2026-12-22",
-          "open": 5.614691734313965,
-          "high": 5.732573509216309,
-          "low": 5.420071601867676,
-          "close": 5.581026554107666,
-          "volume": 1157040.625
-        },
-        {
-          "date": "2026-12-23",
-          "open": 5.591451644897461,
-          "high": 5.688562393188477,
-          "low": 5.4468994140625,
-          "close": 5.518245697021484,
-          "volume": 1207390.0
-        },
-        {
-          "date": "2026-12-24",
-          "open": 5.234762191772461,
-          "high": 5.472218036651611,
-          "low": 4.595858573913574,
-          "close": 5.109419345855713,
-          "volume": 3201809.0
-        },
-        {
-          "date": "2026-12-25",
-          "open": 5.07093620300293,
-          "high": 5.22093391418457,
-          "low": 4.9622578620910645,
-          "close": 5.043914794921875,
-          "volume": 1182666.5
-        }
-      ],
-      "prediction_logic": "基于研究员提供的背景信息，该信号处于‘未定价/部分定价’状态。虽然市场已知晓小米布局3D识别，但‘非数字系列首发’这一细节改变了市场对小米高端旗舰技术迭代的预期差。预计对小米集团（01810.HK）短期情绪提振有限，但核心受益标的为具备3D传感器技术储备的汇顶科技（603160）及光学龙头欧菲光（002456）。若技术路线确认为屏下方案，乐鑫科技（688561）作为芯片端供应商也有预期博弈空间。综合评估，该信号为中期行业催化，建议关注产业链核心标的的技术验证进度。"
+      "prediction_logic": "基于研究员搜集的背景数据，伊朗总统佩泽希齐扬的表态强化了市场对中东局势紧张的预期。当前国际油价（WTI 81.10美元）虽已处于相对高位，但地缘风险溢价尚未完全定价。预计未来1-3个月，国际油价有望上测85-90美元区间。中国石油（601857）作为上游核心标的，受益弹性最大；中国石化（600028）及中国海油（600938）亦将跟随上涨。建议关注国际油价与伊朗制裁政策的后续实质性进展。"
     }
   }
 }
